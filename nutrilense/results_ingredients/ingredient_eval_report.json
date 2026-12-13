@@ -1,0 +1,38 @@
+{
+  "total_gt_entries": 5,
+  "evaluated_ingredient_images": 5,
+  "skipped_no_ingredient_gt": 277,
+  "errors_count": 0,
+  "text_extraction": {
+    "cer": 0.4758,
+    "wer": 0.848
+  },
+  "code_mapping": {
+    "ins_precision": 1.0,
+    "ins_recall": 0.0769,
+    "ins_f1": 0.1429,
+    "ins_tp": 1,
+    "ins_fp": 0,
+    "ins_fn": 12
+  },
+  "allergen_matching": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "tn": 52,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "exact_match_accuracy": 1.0,
+    "exact_match_images": 5,
+    "unable_to_determine_images": 0
+  },
+  "timing": {
+    "total_time_s": 17.79,
+    "mean_latency_s": 3.5448,
+    "median_latency_s": 2.421382000000449
+  },
+  "missed_allergens_count": 0,
+  "missed_allergens": [],
+  "errors": []
+}

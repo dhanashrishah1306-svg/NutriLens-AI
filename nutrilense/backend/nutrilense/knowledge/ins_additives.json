@@ -1,0 +1,986 @@
+{
+ "100": {
+  "code": "100",
+  "name": "Curcumin",
+  "class": "colour",
+  "flag": "info",
+  "note": "Natural yellow colour from turmeric.",
+  "source": null
+ },
+ "101": {
+  "code": "101",
+  "name": "Riboflavin (Vitamin B2)",
+  "class": "colour",
+  "flag": "info",
+  "note": "Yellow colour; also a vitamin.",
+  "source": null
+ },
+ "102": {
+  "code": "102",
+  "name": "Tartrazine",
+  "class": "colour",
+  "flag": "caution",
+  "note": "Synthetic azo dye. Some studies link certain azo dyes to hyperactivity in sensitive children; the EU requires a warning on labels.",
+  "source": null
+ },
+ "110": {
+  "code": "110",
+  "name": "Sunset Yellow FCF",
+  "class": "colour",
+  "flag": "caution",
+  "note": "Synthetic azo dye; same hyperactivity-in-children caution as other azo dyes.",
+  "source": null
+ },
+ "120": {
+  "code": "120",
+  "name": "Carmine / Cochineal",
+  "class": "colour",
+  "flag": "caution",
+  "note": "Red colour made from cochineal insects. Not vegetarian or vegan; can trigger allergy in rare cases.",
+  "source": "animal"
+ },
+ "122": {
+  "code": "122",
+  "name": "Carmoisine (Azorubine)",
+  "class": "colour",
+  "flag": "caution",
+  "note": "Synthetic azo dye; hyperactivity-in-children caution.",
+  "source": null
+ },
+ "124": {
+  "code": "124",
+  "name": "Ponceau 4R",
+  "class": "colour",
+  "flag": "caution",
+  "note": "Synthetic azo dye; hyperactivity-in-children caution.",
+  "source": null
+ },
+ "127": {
+  "code": "127",
+  "name": "Erythrosine",
+  "class": "colour",
+  "flag": "caution",
+  "note": "Synthetic red colour containing iodine; intake limits are low.",
+  "source": null
+ },
+ "129": {
+  "code": "129",
+  "name": "Allura Red AC",
+  "class": "colour",
+  "flag": "caution",
+  "note": "Synthetic azo dye; hyperactivity-in-children caution.",
+  "source": null
+ },
+ "132": {
+  "code": "132",
+  "name": "Indigo Carmine",
+  "class": "colour",
+  "flag": "info",
+  "note": "Synthetic blue colour.",
+  "source": null
+ },
+ "133": {
+  "code": "133",
+  "name": "Brilliant Blue FCF",
+  "class": "colour",
+  "flag": "info",
+  "note": "Synthetic blue colour.",
+  "source": null
+ },
+ "141": {
+  "code": "141",
+  "name": "Chlorophyllin copper complex",
+  "class": "colour",
+  "flag": "info",
+  "note": "Green colour derived from chlorophyll.",
+  "source": null
+ },
+ "143": {
+  "code": "143",
+  "name": "Fast Green FCF",
+  "class": "colour",
+  "flag": "info",
+  "note": "Synthetic green colour.",
+  "source": null
+ },
+ "150a": {
+  "code": "150a",
+  "name": "Plain caramel",
+  "class": "colour",
+  "flag": "info",
+  "note": "Caramel colour made without sulphite or ammonia.",
+  "source": null
+ },
+ "150b": {
+  "code": "150b",
+  "name": "Caustic sulphite caramel",
+  "class": "colour",
+  "flag": "info",
+  "note": "Caramel colour; may trigger sulphite sensitivity.",
+  "source": null
+ },
+ "150c": {
+  "code": "150c",
+  "name": "Ammonia caramel",
+  "class": "colour",
+  "flag": "caution",
+  "note": "Process can form 4-methylimidazole (4-MEI), which IARC classes as possibly carcinogenic (Group 2B) at high exposure.",
+  "source": null
+ },
+ "150d": {
+  "code": "150d",
+  "name": "Sulphite ammonia caramel",
+  "class": "colour",
+  "flag": "caution",
+  "note": "Process can form 4-methylimidazole (4-MEI), IARC Group 2B; also contains sulphite residues. Common in colas.",
+  "source": null
+ },
+ "160a": {
+  "code": "160a",
+  "name": "Beta-carotene",
+  "class": "colour",
+  "flag": "info",
+  "note": "Natural or nature-identical orange colour; provitamin A.",
+  "source": null
+ },
+ "160b": {
+  "code": "160b",
+  "name": "Annatto extracts",
+  "class": "colour",
+  "flag": "info",
+  "note": "Natural orange-red colour; rare allergy reports.",
+  "source": null
+ },
+ "160c": {
+  "code": "160c",
+  "name": "Paprika oleoresin",
+  "class": "colour",
+  "flag": "info",
+  "note": "Natural red-orange colour.",
+  "source": null
+ },
+ "162": {
+  "code": "162",
+  "name": "Beet red",
+  "class": "colour",
+  "flag": "info",
+  "note": "Natural red colour from beetroot.",
+  "source": null
+ },
+ "163": {
+  "code": "163",
+  "name": "Anthocyanins",
+  "class": "colour",
+  "flag": "info",
+  "note": "Natural colours from fruits and vegetables.",
+  "source": null
+ },
+ "171": {
+  "code": "171",
+  "name": "Titanium dioxide",
+  "class": "colour",
+  "flag": "caution",
+  "note": "White pigment; no longer permitted as a food additive in the EU. Check current FSSAI status.",
+  "source": null
+ },
+ "172": {
+  "code": "172",
+  "name": "Iron oxides",
+  "class": "colour",
+  "flag": "info",
+  "note": "Mineral pigments.",
+  "source": null
+ },
+ "200": {
+  "code": "200",
+  "name": "Sorbic acid",
+  "class": "preservative",
+  "flag": "info",
+  "note": "Common preservative.",
+  "source": null
+ },
+ "202": {
+  "code": "202",
+  "name": "Potassium sorbate",
+  "class": "preservative",
+  "flag": "info",
+  "note": "Common preservative.",
+  "source": null
+ },
+ "210": {
+  "code": "210",
+  "name": "Benzoic acid",
+  "class": "preservative",
+  "flag": "caution",
+  "note": "Preservative; can form benzene with vitamin C under heat or light; may aggravate asthma or hives in sensitive people.",
+  "source": null
+ },
+ "211": {
+  "code": "211",
+  "name": "Sodium benzoate",
+  "class": "preservative",
+  "flag": "caution",
+  "note": "Preservative; can form benzene with vitamin C under heat or light; may aggravate asthma or hives in sensitive people.",
+  "source": null
+ },
+ "212": {
+  "code": "212",
+  "name": "Potassium benzoate",
+  "class": "preservative",
+  "flag": "caution",
+  "note": "Preservative; same cautions as other benzoates.",
+  "source": null
+ },
+ "220": {
+  "code": "220",
+  "name": "Sulphur dioxide",
+  "class": "preservative",
+  "flag": "caution",
+  "note": "Sulphite. Can trigger asthma or allergic reactions in sulphite-sensitive people.",
+  "source": null
+ },
+ "221": {
+  "code": "221",
+  "name": "Sodium sulphite",
+  "class": "preservative",
+  "flag": "caution",
+  "note": "Sulphite; can trigger reactions in sulphite-sensitive people.",
+  "source": null
+ },
+ "223": {
+  "code": "223",
+  "name": "Sodium metabisulphite",
+  "class": "preservative",
+  "flag": "caution",
+  "note": "Sulphite; can trigger reactions in sulphite-sensitive people.",
+  "source": null
+ },
+ "224": {
+  "code": "224",
+  "name": "Potassium metabisulphite",
+  "class": "preservative",
+  "flag": "caution",
+  "note": "Sulphite; can trigger reactions in sulphite-sensitive people.",
+  "source": null
+ },
+ "234": {
+  "code": "234",
+  "name": "Nisin",
+  "class": "preservative",
+  "flag": "info",
+  "note": "Antimicrobial peptide produced by bacteria; used in dairy and processed foods.",
+  "source": null
+ },
+ "249": {
+  "code": "249",
+  "name": "Potassium nitrite",
+  "class": "preservative",
+  "flag": "caution",
+  "note": "Curing agent for meats; nitrites can form nitrosamines.",
+  "source": null
+ },
+ "250": {
+  "code": "250",
+  "name": "Sodium nitrite",
+  "class": "preservative",
+  "flag": "caution",
+  "note": "Curing agent for meats; nitrites can form nitrosamines.",
+  "source": null
+ },
+ "251": {
+  "code": "251",
+  "name": "Sodium nitrate",
+  "class": "preservative",
+  "flag": "caution",
+  "note": "Curing agent for meats.",
+  "source": null
+ },
+ "260": {
+  "code": "260",
+  "name": "Acetic acid",
+  "class": "acidity regulator",
+  "flag": "info",
+  "note": "Vinegar acid.",
+  "source": null
+ },
+ "270": {
+  "code": "270",
+  "name": "Lactic acid",
+  "class": "acidity regulator",
+  "flag": "info",
+  "note": "Common acidity regulator.",
+  "source": null
+ },
+ "280": {
+  "code": "280",
+  "name": "Propionic acid",
+  "class": "preservative",
+  "flag": "info",
+  "note": "Mould inhibitor used in bakery.",
+  "source": null
+ },
+ "281": {
+  "code": "281",
+  "name": "Sodium propionate",
+  "class": "preservative",
+  "flag": "info",
+  "note": "Mould inhibitor used in bakery.",
+  "source": null
+ },
+ "282": {
+  "code": "282",
+  "name": "Calcium propionate",
+  "class": "preservative",
+  "flag": "info",
+  "note": "Mould inhibitor used in bread.",
+  "source": null
+ },
+ "300": {
+  "code": "300",
+  "name": "Ascorbic acid (Vitamin C)",
+  "class": "antioxidant",
+  "flag": "info",
+  "note": "Vitamin C used as antioxidant.",
+  "source": null
+ },
+ "301": {
+  "code": "301",
+  "name": "Sodium ascorbate",
+  "class": "antioxidant",
+  "flag": "info",
+  "note": "Vitamin C salt.",
+  "source": null
+ },
+ "304": {
+  "code": "304",
+  "name": "Ascorbyl palmitate",
+  "class": "antioxidant",
+  "flag": "info",
+  "note": "Fat-soluble vitamin C ester.",
+  "source": null
+ },
+ "306": {
+  "code": "306",
+  "name": "Tocopherols (Vitamin E)",
+  "class": "antioxidant",
+  "flag": "info",
+  "note": "Natural antioxidant.",
+  "source": null
+ },
+ "307": {
+  "code": "307",
+  "name": "Alpha-tocopherol",
+  "class": "antioxidant",
+  "flag": "info",
+  "note": "Vitamin E.",
+  "source": null
+ },
+ "310": {
+  "code": "310",
+  "name": "Propyl gallate",
+  "class": "antioxidant",
+  "flag": "caution",
+  "note": "Synthetic antioxidant for fats and oils.",
+  "source": null
+ },
+ "319": {
+  "code": "319",
+  "name": "TBHQ (tert-Butylhydroquinone)",
+  "class": "antioxidant",
+  "flag": "caution",
+  "note": "Synthetic antioxidant used in frying oils and snacks; permitted only at low limits.",
+  "source": null
+ },
+ "320": {
+  "code": "320",
+  "name": "BHA (Butylated hydroxyanisole)",
+  "class": "antioxidant",
+  "flag": "caution",
+  "note": "Synthetic antioxidant; IARC Group 2B (possibly carcinogenic) at high doses in animals.",
+  "source": null
+ },
+ "321": {
+  "code": "321",
+  "name": "BHT (Butylated hydroxytoluene)",
+  "class": "antioxidant",
+  "flag": "caution",
+  "note": "Synthetic antioxidant for fats.",
+  "source": null
+ },
+ "330": {
+  "code": "330",
+  "name": "Citric acid",
+  "class": "acidity regulator",
+  "flag": "info",
+  "note": "Common acidity regulator.",
+  "source": null
+ },
+ "331": {
+  "code": "331",
+  "name": "Sodium citrates",
+  "class": "acidity regulator",
+  "flag": "info",
+  "note": "Acidity regulator.",
+  "source": null
+ },
+ "296": {
+  "code": "296",
+  "name": "Malic acid",
+  "class": "acidity regulator",
+  "flag": "info",
+  "note": "Acidity regulator.",
+  "source": null
+ },
+ "297": {
+  "code": "297",
+  "name": "Fumaric acid",
+  "class": "acidity regulator",
+  "flag": "info",
+  "note": "Acidity regulator.",
+  "source": null
+ },
+ "334": {
+  "code": "334",
+  "name": "Tartaric acid",
+  "class": "acidity regulator",
+  "flag": "info",
+  "note": "Acidity regulator.",
+  "source": null
+ },
+ "322": {
+  "code": "322",
+  "name": "Lecithins",
+  "class": "emulsifier",
+  "flag": "info",
+  "note": "Usually from soy or sunflower; soy-derived lecithin matters for soy allergy.",
+  "source": null
+ },
+ "407": {
+  "code": "407",
+  "name": "Carrageenan",
+  "class": "stabiliser",
+  "flag": "info",
+  "note": "Seaweed-derived thickener.",
+  "source": null
+ },
+ "410": {
+  "code": "410",
+  "name": "Locust bean gum",
+  "class": "thickener",
+  "flag": "info",
+  "note": "Plant gum.",
+  "source": null
+ },
+ "412": {
+  "code": "412",
+  "name": "Guar gum",
+  "class": "thickener",
+  "flag": "info",
+  "note": "Plant gum.",
+  "source": null
+ },
+ "414": {
+  "code": "414",
+  "name": "Gum arabic",
+  "class": "thickener",
+  "flag": "info",
+  "note": "Plant gum.",
+  "source": null
+ },
+ "415": {
+  "code": "415",
+  "name": "Xanthan gum",
+  "class": "thickener",
+  "flag": "info",
+  "note": "Fermentation-derived thickener.",
+  "source": null
+ },
+ "418": {
+  "code": "418",
+  "name": "Gellan gum",
+  "class": "thickener",
+  "flag": "info",
+  "note": "Fermentation-derived gelling agent.",
+  "source": null
+ },
+ "425": {
+  "code": "425",
+  "name": "Konjac",
+  "class": "thickener",
+  "flag": "info",
+  "note": "Plant-derived thickener.",
+  "source": null
+ },
+ "433": {
+  "code": "433",
+  "name": "Polysorbate 80",
+  "class": "emulsifier",
+  "flag": "info",
+  "note": "Synthetic emulsifier.",
+  "source": null
+ },
+ "440": {
+  "code": "440",
+  "name": "Pectin",
+  "class": "thickener",
+  "flag": "info",
+  "note": "Fruit-derived gelling agent.",
+  "source": null
+ },
+ "441": {
+  "code": "441",
+  "name": "Gelatine",
+  "class": "thickener",
+  "flag": "caution",
+  "note": "Made from animal bones or skin. Not vegetarian or vegan.",
+  "source": "animal"
+ },
+ "460": {
+  "code": "460",
+  "name": "Cellulose",
+  "class": "anticaking agent",
+  "flag": "info",
+  "note": "Plant fibre.",
+  "source": null
+ },
+ "466": {
+  "code": "466",
+  "name": "Carboxymethyl cellulose (CMC)",
+  "class": "thickener",
+  "flag": "info",
+  "note": "Modified cellulose thickener.",
+  "source": null
+ },
+ "471": {
+  "code": "471",
+  "name": "Mono- and diglycerides of fatty acids",
+  "class": "emulsifier",
+  "flag": "info",
+  "note": "Fatty-acid source may be plant or animal; the label alone cannot tell.",
+  "source": "may_be_animal"
+ },
+ "472e": {
+  "code": "472e",
+  "name": "DATEM",
+  "class": "emulsifier",
+  "flag": "info",
+  "note": "Dough conditioner; fat source may be plant or animal.",
+  "source": "may_be_animal"
+ },
+ "475": {
+  "code": "475",
+  "name": "Polyglycerol esters of fatty acids",
+  "class": "emulsifier",
+  "flag": "info",
+  "note": "Emulsifier; fat source may be plant or animal.",
+  "source": "may_be_animal"
+ },
+ "481": {
+  "code": "481",
+  "name": "Sodium stearoyl lactylate",
+  "class": "emulsifier",
+  "flag": "info",
+  "note": "Dough conditioner; source may be plant or animal.",
+  "source": "may_be_animal"
+ },
+ "491": {
+  "code": "491",
+  "name": "Sorbitan monostearate",
+  "class": "emulsifier",
+  "flag": "info",
+  "note": "Emulsifier; fat source may be plant or animal.",
+  "source": "may_be_animal"
+ },
+ "339": {
+  "code": "339",
+  "name": "Sodium phosphates",
+  "class": "acidity regulator",
+  "flag": "info",
+  "note": "Phosphate additive; people with kidney disease are often advised to limit phosphate additives.",
+  "source": null
+ },
+ "338": {
+  "code": "338",
+  "name": "Phosphoric acid",
+  "class": "acidity regulator",
+  "flag": "info",
+  "note": "Acidulant common in colas.",
+  "source": null
+ },
+ "341": {
+  "code": "341",
+  "name": "Calcium phosphates",
+  "class": "raising agent",
+  "flag": "info",
+  "note": "Mineral additive.",
+  "source": null
+ },
+ "450": {
+  "code": "450",
+  "name": "Diphosphates",
+  "class": "raising agent",
+  "flag": "info",
+  "note": "Phosphate additive.",
+  "source": null
+ },
+ "451": {
+  "code": "451",
+  "name": "Triphosphates",
+  "class": "raising agent",
+  "flag": "info",
+  "note": "Phosphate additive.",
+  "source": null
+ },
+ "452": {
+  "code": "452",
+  "name": "Polyphosphates",
+  "class": "raising agent",
+  "flag": "info",
+  "note": "Phosphate additive.",
+  "source": null
+ },
+ "500": {
+  "code": "500",
+  "name": "Sodium carbonates",
+  "class": "raising agent",
+  "flag": "info",
+  "note": "Baking soda family; adds sodium.",
+  "source": null
+ },
+ "500(i)": {
+  "code": "500(i)",
+  "name": "Sodium carbonate",
+  "class": "raising agent",
+  "flag": "info",
+  "note": "Adds sodium.",
+  "source": null
+ },
+ "500(ii)": {
+  "code": "500(ii)",
+  "name": "Sodium hydrogen carbonate (baking soda)",
+  "class": "raising agent",
+  "flag": "info",
+  "note": "Adds sodium.",
+  "source": null
+ },
+ "501": {
+  "code": "501",
+  "name": "Potassium carbonates",
+  "class": "raising agent",
+  "flag": "info",
+  "note": "Raising agent.",
+  "source": null
+ },
+ "503": {
+  "code": "503",
+  "name": "Ammonium carbonates",
+  "class": "raising agent",
+  "flag": "info",
+  "note": "Raising agent.",
+  "source": null
+ },
+ "503(i)": {
+  "code": "503(i)",
+  "name": "Ammonium carbonate",
+  "class": "raising agent",
+  "flag": "info",
+  "note": "Raising agent.",
+  "source": null
+ },
+ "503(ii)": {
+  "code": "503(ii)",
+  "name": "Ammonium hydrogen carbonate",
+  "class": "raising agent",
+  "flag": "info",
+  "note": "Raising agent.",
+  "source": null
+ },
+ "504": {
+  "code": "504",
+  "name": "Magnesium carbonates",
+  "class": "anticaking agent",
+  "flag": "info",
+  "note": "Anticaking agent.",
+  "source": null
+ },
+ "551": {
+  "code": "551",
+  "name": "Silicon dioxide",
+  "class": "anticaking agent",
+  "flag": "info",
+  "note": "Anticaking agent.",
+  "source": null
+ },
+ "570": {
+  "code": "570",
+  "name": "Stearic acid",
+  "class": "anticaking agent",
+  "flag": "info",
+  "note": "Fatty acid; source may be plant or animal.",
+  "source": "may_be_animal"
+ },
+ "620": {
+  "code": "620",
+  "name": "Glutamic acid",
+  "class": "flavour enhancer",
+  "flag": "info",
+  "note": "Glutamate source.",
+  "source": null
+ },
+ "621": {
+  "code": "621",
+  "name": "Monosodium glutamate (MSG)",
+  "class": "flavour enhancer",
+  "flag": "caution",
+  "note": "Flavour enhancer; adds sodium. Some people report sensitivity symptoms.",
+  "source": null
+ },
+ "622": {
+  "code": "622",
+  "name": "Monopotassium glutamate",
+  "class": "flavour enhancer",
+  "flag": "info",
+  "note": "Glutamate salt.",
+  "source": null
+ },
+ "627": {
+  "code": "627",
+  "name": "Disodium guanylate",
+  "class": "flavour enhancer",
+  "flag": "info",
+  "note": "Flavour enhancer; may be sourced from fish or yeast.",
+  "source": "may_be_animal"
+ },
+ "631": {
+  "code": "631",
+  "name": "Disodium inosinate",
+  "class": "flavour enhancer",
+  "flag": "info",
+  "note": "Flavour enhancer; may be sourced from meat, fish or fermentation.",
+  "source": "may_be_animal"
+ },
+ "635": {
+  "code": "635",
+  "name": "Disodium 5'-ribonucleotides",
+  "class": "flavour enhancer",
+  "flag": "info",
+  "note": "Flavour enhancer (627+631); source may be animal.",
+  "source": "may_be_animal"
+ },
+ "420": {
+  "code": "420",
+  "name": "Sorbitol",
+  "class": "sweetener",
+  "flag": "info",
+  "note": "Polyol; large amounts can cause digestive upset.",
+  "source": null
+ },
+ "421": {
+  "code": "421",
+  "name": "Mannitol",
+  "class": "sweetener",
+  "flag": "info",
+  "note": "Polyol; laxative effect in large amounts.",
+  "source": null
+ },
+ "950": {
+  "code": "950",
+  "name": "Acesulfame potassium",
+  "class": "sweetener",
+  "flag": "info",
+  "note": "Artificial sweetener.",
+  "source": null
+ },
+ "951": {
+  "code": "951",
+  "name": "Aspartame",
+  "class": "sweetener",
+  "flag": "caution",
+  "note": "Artificial sweetener; contains phenylalanine, unsafe for people with phenylketonuria (PKU).",
+  "source": null
+ },
+ "952": {
+  "code": "952",
+  "name": "Cyclamates",
+  "class": "sweetener",
+  "flag": "caution",
+  "note": "Artificial sweetener; not permitted in some countries.",
+  "source": null
+ },
+ "954": {
+  "code": "954",
+  "name": "Saccharin",
+  "class": "sweetener",
+  "flag": "info",
+  "note": "Artificial sweetener.",
+  "source": null
+ },
+ "955": {
+  "code": "955",
+  "name": "Sucralose",
+  "class": "sweetener",
+  "flag": "info",
+  "note": "Artificial sweetener.",
+  "source": null
+ },
+ "960": {
+  "code": "960",
+  "name": "Steviol glycosides",
+  "class": "sweetener",
+  "flag": "info",
+  "note": "Stevia-derived sweetener.",
+  "source": null
+ },
+ "962": {
+  "code": "962",
+  "name": "Aspartame-acesulfame salt",
+  "class": "sweetener",
+  "flag": "caution",
+  "note": "Artificial sweetener; contains phenylalanine (PKU).",
+  "source": null
+ },
+ "965": {
+  "code": "965",
+  "name": "Maltitol",
+  "class": "sweetener",
+  "flag": "info",
+  "note": "Polyol; can raise blood sugar somewhat and cause digestive upset.",
+  "source": null
+ },
+ "967": {
+  "code": "967",
+  "name": "Xylitol",
+  "class": "sweetener",
+  "flag": "info",
+  "note": "Polyol; toxic to dogs.",
+  "source": null
+ },
+ "968": {
+  "code": "968",
+  "name": "Erythritol",
+  "class": "sweetener",
+  "flag": "info",
+  "note": "Polyol.",
+  "source": null
+ },
+ "1200": {
+  "code": "1200",
+  "name": "Polydextrose",
+  "class": "bulking agent",
+  "flag": "info",
+  "note": "Bulking agent.",
+  "source": null
+ },
+ "924": {
+  "code": "924",
+  "name": "Potassium bromate",
+  "class": "flour treatment agent",
+  "flag": "caution",
+  "note": "Flour improver; FSSAI removed it from the permitted list in 2016. Its presence would need checking.",
+  "source": null
+ },
+ "927b": {
+  "code": "927b",
+  "name": "Carbamide (Urea)",
+  "class": "flour treatment agent",
+  "flag": "info",
+  "note": "Yeast food.",
+  "source": null
+ },
+ "920": {
+  "code": "920",
+  "name": "L-Cysteine",
+  "class": "flour treatment agent",
+  "flag": "caution",
+  "note": "Dough conditioner that may be sourced from animal hair or feathers.",
+  "source": "may_be_animal"
+ },
+ "901": {
+  "code": "901",
+  "name": "Beeswax",
+  "class": "glazing agent",
+  "flag": "caution",
+  "note": "Animal-derived (bees). Not vegan.",
+  "source": "animal"
+ },
+ "903": {
+  "code": "903",
+  "name": "Carnauba wax",
+  "class": "glazing agent",
+  "flag": "info",
+  "note": "Plant wax.",
+  "source": null
+ },
+ "904": {
+  "code": "904",
+  "name": "Shellac",
+  "class": "glazing agent",
+  "flag": "caution",
+  "note": "Secreted by lac insects. Not vegan; vegetarian status debated.",
+  "source": "animal"
+ },
+ "422": {
+  "code": "422",
+  "name": "Glycerol",
+  "class": "humectant",
+  "flag": "info",
+  "note": "Source may be plant or animal.",
+  "source": "may_be_animal"
+ },
+ "1520": {
+  "code": "1520",
+  "name": "Propylene glycol",
+  "class": "humectant",
+  "flag": "info",
+  "note": "Synthetic humectant.",
+  "source": null
+ },
+ "1401": {
+  "code": "1401",
+  "name": "Acid-treated starch",
+  "class": "modified starch",
+  "flag": "info",
+  "note": "Modified starch, an industrial ingredient.",
+  "source": null
+ },
+ "1412": {
+  "code": "1412",
+  "name": "Distarch phosphate",
+  "class": "modified starch",
+  "flag": "info",
+  "note": "Modified starch.",
+  "source": null
+ },
+ "1414": {
+  "code": "1414",
+  "name": "Acetylated distarch phosphate",
+  "class": "modified starch",
+  "flag": "info",
+  "note": "Modified starch.",
+  "source": null
+ },
+ "1422": {
+  "code": "1422",
+  "name": "Acetylated distarch adipate",
+  "class": "modified starch",
+  "flag": "info",
+  "note": "Modified starch.",
+  "source": null
+ },
+ "1442": {
+  "code": "1442",
+  "name": "Hydroxypropyl distarch phosphate",
+  "class": "modified starch",
+  "flag": "info",
+  "note": "Modified starch.",
+  "source": null
+ },
+ "1450": {
+  "code": "1450",
+  "name": "Starch sodium octenyl succinate",
+  "class": "modified starch",
+  "flag": "info",
+  "note": "Modified starch.",
+  "source": null
+ }
+}

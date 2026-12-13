@@ -1,0 +1,3328 @@
+{
+ "8901719134845_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719134845",
+  "nutrients_per_100g": {
+   "energy": 448.0,
+   "protein": 7.0,
+   "total_sugar": 25.5,
+   "added_sugar": 25.0,
+   "total_fat": 11.8,
+   "saturated_fat": 6.2,
+   "sodium": 300.0
+  },
+  "serving_size_g": 15.0
+ },
+ "8901719134845_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719134845",
+  "ingredients_text": "REFINED WHEAT FLOUR (MAIDA) 68%, SUGAR, REFINED PALM OIL, INVERT SUGAR SYRUP (SUGAR, CITRIC ACID), IODISED SALT, RAISING AGENTS [INS 503(ii), 500(ii)], MILK SOLIDS, FLOUR TREATMENT AGENTS [INS 1101(ii)] AND EMULSIFIER OF VEGETABLE ORIGIN [INS 472e]\r\nCONTAINS ADDED FLAVOURS (ARTIFICIAL FLAVOURING SUBSTANCE - VANILLA)mm",
+  "ins": [
+   "1101",
+   "1101(ii)",
+   "330",
+   "472e",
+   "500",
+   "500(ii)",
+   "503"
+  ]
+ },
+ "8901719134852_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719134852",
+  "nutrients_per_100g": {
+   "energy": 3.4,
+   "protein": 6.9,
+   "total_sugar": 25.5,
+   "added_sugar": 27.5,
+   "total_fat": 13.0,
+   "saturated_fat": 6.0,
+   "sodium": 0.0
+  }
+ },
+ "8901719134852_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719134852",
+  "ingredients_text": "REFINED WHEAT FLOUR (MAIDA) (70%), SUGAR, REFINED PALM OIL, INVERT SUGAR SYRUP# [SUGAR, CITRIC ACID], IODISED SALT, RAISING AGENTS [503(ii), 500(ii)], MILK SOLIDS, ARTIFICIAL (VANILLA) FLAVOURING SUBSTANCES, EMULSIFIER OF VEGETABLE ORIGIN [472e] AND FLOUR TREATMENT AGENT [1101(ii)]. #(D-GLUCOSE, LEVULOSE). CONTAINS: WHEAT, MILK",
+  "ins": [
+   "1101",
+   "330",
+   "472e",
+   "500",
+   "503"
+  ]
+ },
+ "8901063139329_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063139329",
+  "nutrients_per_100g": {
+   "energy": 492.0,
+   "protein": 4.7,
+   "total_sugar": 37.0,
+   "added_sugar": 35.2,
+   "total_fat": 19.9,
+   "saturated_fat": 7.7,
+   "sodium": 118000.0
+  },
+  "serving_size_g": 10.0
+ },
+ "8901063139329_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063139329",
+  "ingredients_text": "Flavoured\nSandwich BiscuitsINGREDIENTS: REFINED WHEAT FLOUR (MAIDAL SUGAR (331 Nutr\nREFINED PALM OIL, EDIBLE MAIZE STARCH, COCOA SOLIDS (2:7% Per 1\nMILK SOLIDS, RAISING AGENTS (500i)& 503(0)1, EMULSIRERS r\n(471& 322(0)) AND IODISED SALT,\nCONTAINS PERMITTED HATURAL (150a&150d)&SYNTHETIC\n(122,110, 133&102) FOOD COLOURS AND ADDED FLAVOURS\n(NATURE IDENTICAL&ARTIFICIAL (VANILLA, CHOCOLATE MILK\nMILKY COCOA) FLAVOURING SUBSTANCES\n(Numbers in brackets as per International Numbering System\nCONTAINS WHEAT, MILK AND SOYA\nSTORE IN A CO00L, HYGIENIC AND DRY PLACE TRANSFER wChole\nCONTENTS T0 A CLEAN AIRTIGHT CONTAINER ONCE OPENEDof wFatEner",
+  "ins": [
+   "110",
+   "122",
+   "322",
+   "503"
+  ]
+ },
+ "8902080000227_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8902080000227",
+  "nutrients_per_100g": {
+   "energy": 28.0,
+   "protein": 0.0,
+   "total_sugar": 7.0,
+   "added_sugar": 17.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 53.0
+  }
+ },
+ "8902080000227_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8902080000227",
+  "ingredients_text": "CARBONATED WATER, SUGAR, ACIDITY REGULATORS (330, 331), SEQUESTERANTS (INS 452, INS 385), TAURINE, CAFFEINE (0.03%), PRESERVATIVES (INS 211, INS 202), SWEETENERS (INS 955, INS 950), INOSITOL, VITAMINS PREMIX, E129 AND ADDED FLAVOUR (NATURAL AND NATURE IDENTICAL FLAVOURING SUBSTANCES)",
+  "ins": [
+   "129",
+   "202",
+   "211",
+   "330",
+   "331",
+   "385",
+   "452",
+   "950",
+   "955"
+  ]
+ },
+ "8906010500764_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500764",
+  "nutrients_per_100g": {
+   "energy": 514.0,
+   "protein": 7.0,
+   "total_sugar": 2.0,
+   "added_sugar": 2.0,
+   "total_fat": 25.0,
+   "saturated_fat": 12.0,
+   "sodium": 868.0
+  },
+  "serving_size_g": 30.0
+ },
+ "8906010500764_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500764",
+  "ingredients_text": "Rice meal (43%), edible vegetable oil (palmolein, rice bran), corn meal (3%), chickpea flour, edible common salt, spices & condiments 2% (cumin, chilli black pepper, dry mango), dehydrated vegetable powder (onion, garlic) sugar, acidity regulator (ins 330), anticaking agent (ins 551), flavour enhancer (ins 627, ins 631), natural and nature identical flavouring substances (garlic, black pepper), paprika extract (ins 160C).",
+  "ins": [
+   "160c",
+   "330",
+   "551",
+   "627",
+   "631"
+  ]
+ },
+ "8901063093522_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063093522",
+  "nutrients_per_100g": {
+   "energy": 512.0,
+   "protein": 7.0,
+   "total_sugar": 22.0,
+   "added_sugar": 16.5,
+   "total_fat": 24.0,
+   "saturated_fat": 11.0,
+   "sodium": 0.0
+  },
+  "serving_size_g": 15.0
+ },
+ "8901063093522_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063093522",
+  "ingredients_text": "INGREDIENTS REFINED WHEAT FLOUR (MAIDA), EDIBLE VEGETABLE OIL (PALM), SUGAR, CASHEW NUTS (4.5%), INVERT SYRUP, MILK SOLIDS, BUTTER (96%), RAISING AGENTS (503&5000TH 100ISED SALT AND EMULSIFIERS (322,471,472) CONTAINS ADDED FLAVOURS (NATURE IDENTICAL AND ARTIFICIAL (MILK AND VANILLA) FLAVOURING SUBSTANCES! (Numbers in brackets as per laternational Numbering System) CONTAINS WHEAT, NUTS, MILK AND SOYA.",
+  "ins": [
+   "322",
+   "471"
+  ]
+ },
+ "8901058017687_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901058017687",
+  "nutrients_per_100g": {
+   "energy": 384.0,
+   "protein": 8.2,
+   "total_sugar": 1.8,
+   "added_sugar": 1.1,
+   "total_fat": 12.5,
+   "saturated_fat": 8.2,
+   "sodium": 1000.0
+  },
+  "serving_size_g": 70.0
+ },
+ "8901063162914_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063162914",
+  "nutrients_per_100g": {
+   "energy": 445.0,
+   "protein": 7.9,
+   "total_sugar": 21.2,
+   "added_sugar": 20.8,
+   "total_fat": 10.6,
+   "saturated_fat": 5.1,
+   "sodium": 316.0
+  },
+  "serving_size_g": 15.0
+ },
+ "8901063162914_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063162914",
+  "ingredients_text": "REFINED WHEAT FLOUR (MAIDA) (73%), SUGAR, REFINED PALM OIL, INVERT SUGAR SYRUP, MILK PRODUCTS (MILK SOLIDS & SWEETENED CONDENSED PARTLY SKIMMED MILK), RAISING AGENTS [503(i)&500), 10DISED SALT, MINERALS, ARTIFICIAL (MILK & VANILLA) & NATURE IDENTICAL FLAVOURING SUBSTANCES, EMULSIFIER (472e), DOUGH CONDITIONER (223) VITAMINS AND COLOUR (150d).",
+  "ins": [
+   "150d",
+   "472e",
+   "500",
+   "503"
+  ]
+ },
+ "8901764042911_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764042911",
+  "nutrients_per_100g": {
+   "energy": 39.0,
+   "protein": 0.0,
+   "total_sugar": 9.5,
+   "added_sugar": 9.5,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 22.0
+  },
+  "serving_size_g": 200.0
+ },
+ "8901764042911_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764042911",
+  "ingredients_text": "Carbonated water, sugar, acidity regulator (338), caffeine (8.1 mg/100 g), sweetener (960), colour (150 d), flavours (natural, nature-identical & artificial (cola) flavouring substances).",
+  "ins": [
+   "100",
+   "150",
+   "338",
+   "960"
+  ]
+ },
+ "8906010500245_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500245",
+  "nutrients_per_100g": {
+   "energy": 482.0,
+   "protein": 10.9,
+   "total_sugar": 9.4,
+   "added_sugar": 0.5,
+   "total_fat": 23.2,
+   "saturated_fat": 10.5,
+   "sodium": 811.0
+  }
+ },
+ "8906010500245_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500245",
+  "ingredients_text": "puffed rice (85%), chickpea flour, edible vegetable oil (contains one or more of the following: palmolein, rice bran, corn, cottonseed, rice flour, red lentils, spices & condiments (chilli, black pepper, curry leaves, dried ginger, dry mango powder, coriander, turmeric, fennel, black salt, cumin, asafoetida), sugar, salt, dehydrated vegetable powder (garlic, tamarind, onion), dry mango powder, black salt, sugar, hydrolyzed vegetable protein (soya), maltodextrin, anticaking substances, acidity regulator (E330), raising agent (E500), flavour enhancer (E635)",
+  "ins": [
+   "330",
+   "500",
+   "635"
+  ]
+ },
+ "8906010502232_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010502232",
+  "nutrients_per_100g": {
+   "energy": 608.0,
+   "protein": 7.7,
+   "total_sugar": 2.0,
+   "added_sugar": 2.0,
+   "total_fat": 43.9,
+   "saturated_fat": 20.7,
+   "sodium": 1033.0
+  },
+  "serving_size_g": 30.0
+ },
+ "8906010502232_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010502232",
+  "ingredients_text": "EDIBLE VEGETABLE OIL (PALMOLEIN, RICE BRAN), POTATO FLAKES (23%), CHICKPEA FLOUR (19%), MOTH BEAN FLOUR, STARCH, BLACK SALT, EDIBLE COMMON SALT, SUGAR, DEHYDRATED VEGETABLE POWDER ONION GARLIC, SPICES & CONDIMENTS (CHILLI, DRY MANGO, CUMIN, CORIANDER TURMERIC, NUTMEG, MACE), MILK SOLIDS (WHEY) (0.06%), HYDROLYZED VEGETABLE PROTEIN (SOYA), ACIDITY REGULATOR (INS 296, INS 330 ANTICAKING AGENT (INS 551), FLAVOUR ENHANCER (INS 627, INS 631 TURAL & NATURE IDENTICAL FLAVOURING SUBSTANCES (CHILLI, CUMIN",
+  "ins": [
+   "296",
+   "330",
+   "551",
+   "627",
+   "631"
+  ]
+ },
+ "8906010500900_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500900",
+  "nutrients_per_100g": {
+   "energy": 484.0,
+   "protein": 7.5,
+   "total_sugar": 2.0,
+   "added_sugar": 1.0,
+   "total_fat": 21.5,
+   "saturated_fat": 10.0,
+   "sodium": 1423.0
+  }
+ },
+ "8906010500900_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500900",
+  "ingredients_text": "REFINED WHEAT FLOUR (MAIDA) (60%), EDIBLE VEGETABLE OIL (PALMOLEIN, RICE BRAN), TAPIOCA STARCH, CORN FLOUR, EDIBLE COMMON SALT, DEHYDRATED VEGETABLE POWDER (ONION, GARLIC, TAMARIND), SPICES & CONDIMENTS 2% (DRY MANGO, CHILLI, PEPPER, CUMIN), SUGAR, YEAST EXTRACT, ACIDITY REGULATOR (INS 296, INS 330, INS 334), NATURAL & NATURE IDENTICAL FLAVOURING SUBSTANCES (MASALA), FLAVOUR ENHANCER (INS 627, INS 631), ANTICAKING AGENT (INS 551, INS 341 (III)), PAPRIKA EXTRACT (INS 160C).",
+  "ins": [
+   "160c",
+   "296",
+   "330",
+   "334",
+   "341",
+   "341(iii)",
+   "551",
+   "627",
+   "631"
+  ]
+ },
+ "8906010500023_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500023",
+  "ingredients_text": "POTATO (89%), EDIBLE VEGETABLE OIL (PALMOLEIN), EDIBLE COMMON SALT (0.4%).",
+  "ins": []
+ },
+ "8901764032912_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764032912",
+  "nutrients_per_100g": {
+   "energy": 40.0,
+   "protein": 0.0,
+   "total_sugar": 9.8,
+   "added_sugar": 9.8,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 14.0
+  },
+  "serving_size_g": 200.0
+ },
+ "8901764032912_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764032912",
+  "ingredients_text": "CARBONATED WATER, SUGAR, ACIDITY REGULATORS (330, 331(iii)), PRESERVATIVE (211), SWEETENER(960), FLAVOURS (NATURAL FLAVORING SUBSTANCES).",
+  "ins": [
+   "211",
+   "330",
+   "331",
+   "960"
+  ]
+ },
+ "7622202225512_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "7622202225512",
+  "nutrients_per_100g": {
+   "energy": 483.0,
+   "protein": 5.2,
+   "total_sugar": 38.9,
+   "added_sugar": 38.5,
+   "total_fat": 19.6,
+   "saturated_fat": 9.7,
+   "sodium": 420.0
+  },
+  "serving_size_g": 100.0
+ },
+ "7622202225512_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "7622202225512",
+  "ingredients_text": "Refined Wheat Flour (Maida), Sugar, Fractionated Fat, Palmolein, Invert Sugar, Cocoa Solids (2%), Leavening Agents (500)(ii), 503 (ii)), Starch, lodised Salt, Emulsifier (322), Nature Identical Flavouring Substances. Allergen Information: Contains Wheat, Sulphite, Soy. \nMay Contain Milk and Barley.",
+  "ins": [
+   "322"
+  ]
+ },
+ "8904043901015_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904043901015",
+  "nutrients_per_100g": {
+   "energy": 0.0,
+   "protein": 0.0,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 0.0
+  },
+  "serving_size_g": 1.0
+ },
+ "8904043901015_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904043901015",
+  "ingredients_text": "Edible Common Salt, Potassium Iodate (2mg) and INS 536",
+  "ins": [
+   "536"
+  ]
+ },
+ "8901058000290_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901058000290",
+  "ingredients_text": "NOODLES: Refined wheat flour (Maida), Palm oil, lodized salt, Wheat gluten, Thickeners (508 & 412). Acidity regulators (501(i) & 500(i)) and Humectant (451(i)). MASALA TASTEMAKER®: Mixed spices (25.6%) (Onion powder, Coriander powder, Turmeric powder, Red chilli powder, Garlic powder, Cumin powder, Aniseed powder, Ginger powder, Fenugreek powder, Black pepper powder, Clove powder, Green cardamom powder & Nutmeg powder), Refined wheat flour (Maida), Hydrolysed groundnut protein, Sugar, Palm oil, Starch, lodized salt, Thickener (508), Flavour enhancer (635), Toasted onion flakes, Acidity regulator (330). Colour (150d), Mineral and Wheat gluten. Allergen Note: Contains Wheat & Nut. May contain Milk, Mustard, Oats And Soy.",
+  "ins": [
+   "150d",
+   "330",
+   "412",
+   "451",
+   "500",
+   "501",
+   "508",
+   "635"
+  ]
+ },
+ "3948764032912_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "3948764032912",
+  "nutrients_per_100g": {
+   "energy": 40.0,
+   "protein": 0.0,
+   "total_sugar": 9.8,
+   "added_sugar": 0.0,
+   "total_fat": 9.8,
+   "saturated_fat": 9.8,
+   "sodium": 14.0
+  },
+  "serving_size_g": 200.0
+ },
+ "3948764032912_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "3948764032912",
+  "ingredients_text": "Sprite",
+  "ins": []
+ },
+ "8901063092853_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063092853",
+  "nutrients_per_100g": {
+   "energy": 504.0,
+   "protein": 7.0,
+   "total_sugar": 22.0,
+   "added_sugar": 28.3,
+   "total_fat": 24.0,
+   "saturated_fat": 11.0,
+   "sodium": 218.0
+  }
+ },
+ "8901063092853_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063092853",
+  "ingredients_text": "REFINED WHEAT FLOUR, SUGAR, EDIBLE VEGETABLE OIL (PALM), SUGAR, CASHEW BUTS (4.5%), INTERESTERIFIED VEGETABLE FAT, COCOA SOLIDS (3%), INVERT SYRUP, MILK SOLIDS, BUTTER (0.6%) RAISING AGENTS [503(II), 500(II), IODISED SALT AND EMULSIFIER(322, 471, 472E). CONTAINS ADDED FLAVOURS [NATURE IDENTICAL AND ARTIFICIAL FLAVOURING SUBSTANCES - MILK AND VANILLA]",
+  "ins": [
+   "322",
+   "471",
+   "472e",
+   "500",
+   "503"
+  ]
+ },
+ "8906017290040_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906017290040",
+  "nutrients_per_100g": {
+   "energy": 0.0,
+   "protein": 0.0,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 0.0
+  }
+ },
+ "8906017290040_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906017290040",
+  "ingredients_text": "TREATED WATER, MINERALS (CALCIUM CHLORIDE, MAGNESIUM SULPHATE, POTASSIUM BICARBONATE).",
+  "ins": []
+ },
+ "3948764042911_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "3948764042911",
+  "ingredients_text": "Carbonated water, sugar, acidity regulator (338), caffeine, sweetener (INS 960), colour (150d), flavours (natural, nature-identical & artificial (cola) flavouring substances).",
+  "ins": [
+   "150d",
+   "338",
+   "960"
+  ]
+ },
+ "8901719129988_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719129988",
+  "nutrients_per_100g": {
+   "energy": 469.0,
+   "protein": 6.1,
+   "total_sugar": 31.0,
+   "added_sugar": 30.7,
+   "total_fat": 15.9,
+   "saturated_fat": 8.6,
+   "sodium": 205.0
+  },
+  "serving_size_g": 18.0
+ },
+ "8901719129988_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719129988",
+  "ingredients_text": "REFINED WHEAT FLOUR(MAIDA), SUGAR, REFINED PALM OIL, CHOCO CHIPS(8.4%), [SUGAR, EDIBLE VEGETABLE FAT (HYDROGENATED OILS), COCOA SOLIDS, DEXTROSE, EMULSIFIER (SOY LECITHIN) AND ARTIFICIAL FLAVOURING SUBSTANCES (VANILLA)], INVERT SUGAR SYRUP, COCOA SOLIDS (0.5%), IODISED SALT, RAISING AGENTS [503 (ii), 500 (ii)] AND EMULSIFIER OF VEGETABLE ORIGIN (472e)\r\nCONTAINS PERMITTED NATURAL FOOD COLOURS [ 150c, 150d ] AND ADDED FLAVOUR (ARTIFICIAL FLAVOURING SUBSTANCES - CHOCOLATE).",
+  "ins": [
+   "150c",
+   "150d",
+   "322",
+   "322(i)",
+   "500",
+   "503"
+  ]
+ },
+ "7622202334009_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "7622202334009",
+  "nutrients_per_100g": {
+   "energy": 525.0,
+   "protein": 6.8,
+   "total_sugar": 58.8,
+   "total_fat": 27.9,
+   "saturated_fat": 18.7,
+   "sodium": 107.0
+  },
+  "serving_size_g": 11.0
+ },
+ "8906010500627_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500627",
+  "nutrients_per_100g": {
+   "energy": 554.0,
+   "protein": 6.5,
+   "total_sugar": 5.0,
+   "added_sugar": 3.6,
+   "total_fat": 33.2,
+   "saturated_fat": 16.0,
+   "sodium": 710.0
+  },
+  "serving_size_g": 30.0
+ },
+ "8906010500627_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500627",
+  "ingredients_text": "Rice meal (42%), edible vegetable oil (palmolein, rice bran), corn meal (13%), chickpea flour, sugar, edible common salt, dehydrated vegetable powder (tomato (0.8%), onion, garlic), chilli powder, anticaking agent (ins 551), emulsifier (ins 414), flavour enhancer (ins 627, ins 631), natural & nature identical flavouring substances (tomato).",
+  "ins": [
+   "414",
+   "551",
+   "627",
+   "631"
+  ]
+ },
+ "8901030921667_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901030921667",
+  "nutrients_per_100g": {
+   "energy": 133.333,
+   "protein": 1.333,
+   "total_sugar": 29.333,
+   "added_sugar": 26.0,
+   "total_fat": 0.667,
+   "saturated_fat": 0.0,
+   "sodium": 946.667
+  },
+  "serving_size_g": 15.0
+ },
+ "8901030921667_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901030921667",
+  "ingredients_text": "WATER, TOMATO PASTE* (28%), SUGAR, IODISED SALT, ACIDITY REGULATOR - E260, STABILIZERS - E1422, E415, PRESERVATIVE - E211, ONION POWDER, GARLIC POWDER, SPICES AND CONDIMENTS.",
+  "ins": [
+   "1422",
+   "211",
+   "260",
+   "415"
+  ]
+ },
+ "8901764092206_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764092206",
+  "nutrients_per_100g": {
+   "energy": 63.0,
+   "protein": 0.0,
+   "total_sugar": 14.9,
+   "added_sugar": 13.3,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 24.9
+  }
+ },
+ "8901764092206_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764092206",
+  "ingredients_text": "WATER, MANGO PULP (19.5%), SUGAR, ACIDITY REGULATORS (330, 331(iii)), ANTIOXIDANT (300), PRESERVATIVE (202), COLOUR (110), MANGO FLAVOURS (NATURAL, NATURE-IDENTICAL & ARTIFICIAL FLAVOURING SUBSTANCES).",
+  "ins": [
+   "110",
+   "202",
+   "300",
+   "330",
+   "331"
+  ]
+ },
+ "8901030535895_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901030535895",
+  "ingredients_text": "Coffee 70%, Chicory 30%",
+  "ins": []
+ },
+ "8901030897542_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901030897542",
+  "nutrients_per_100g": {
+   "energy": 133.0,
+   "protein": 1.1,
+   "total_sugar": 29.2,
+   "added_sugar": 26.0,
+   "total_fat": 0.4,
+   "saturated_fat": 0.03,
+   "sodium": 948.0
+  },
+  "serving_size_g": 15.0
+ },
+ "8901030897542_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901030897542",
+  "ingredients_text": "water, tomato paste (28%), sugar, iodised salt, acidity regulator-E260, stabilizers - E1422, E415, Preservetive - E211, Onion power, garlic powder, spices and condiments.",
+  "ins": [
+   "1422",
+   "211",
+   "260",
+   "415"
+  ]
+ },
+ "8901764082405_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764082405",
+  "nutrients_per_100g": {
+   "energy": 0.0,
+   "protein": 0.0,
+   "total_sugar": 0.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 0.1
+  }
+ },
+ "8901764082405_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764082405",
+  "ingredients_text": "Treated Water, Salts of Sodium and Magnesium",
+  "ins": []
+ },
+ "8906010500337_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500337",
+  "nutrients_per_100g": {
+   "energy": 594.0,
+   "protein": 8.8,
+   "total_sugar": 0.9,
+   "added_sugar": 0.0,
+   "total_fat": 39.9,
+   "saturated_fat": 20.8,
+   "sodium": 681.0
+  },
+  "serving_size_g": 30.0
+ },
+ "8906010500337_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500337",
+  "ingredients_text": "Ok",
+  "ins": []
+ },
+ "8901063029255_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063029255",
+  "nutrients_per_100g": {
+   "energy": 483.0,
+   "protein": 5.0,
+   "total_sugar": 32.9,
+   "added_sugar": 30.431,
+   "total_fat": 19.0,
+   "saturated_fat": 9.5,
+   "sodium": 211000.0
+  }
+ },
+ "8901063029255_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063029255",
+  "ingredients_text": "REFINED WHEAT FLOUR (MAIDA), SUGAR (24%), REFINED PALM OIL & INTERESTERIFIED VEGETABLE FAT, INVERT SUGAR SYRUP, DEXTROSE, MILK PRODUCTS (MILK SOLIDS & SWEETENED CONDENSED MILK), EDIBLE MAIZE STARCH, MALTODEXTRIN, FRUIT PRODUCTS (0.7%) (APPLE JUICE CONCENTRATE, BANANA POWDER & PLUM JUICE CONCENTRATE), IODISED SALT, EMULSIFIERS [322(i) & 471], RAISING AGENTS [503(ii) & 500(ii)], NATURE IDENTICAL AND ARTIFICIAL (MIXED FRUIT, VANILLA & BUTTER) FLAVOURING SUBSTANCES, ACIDITY REGULATORS (330 & 331), GELLING AGENT (440) AND COLOUR (122). (Numbers in brackets as per International Numbering System) CONTAINS WHEAT, MILK AND SOYA. ydrate-73g, of which Total 31 Total Fat-19g/141 no unsaturated fatty acids-7.29 fss Lic. No. 10015 100120260N For Mfg unit address & Lic. No. read the last two characters of CWALIOR 474005, MADHYA PRADESH Lic. No. the &quot;Lot No. and see address panel. 06-1.8. MANGHARAM FOODS 01129",
+  "ins": [
+   "122",
+   "322",
+   "331",
+   "440",
+   "471",
+   "500",
+   "503"
+  ]
+ },
+ "8901491100519_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491100519",
+  "nutrients_per_100g": {
+   "energy": 557.0,
+   "protein": 6.0,
+   "total_sugar": 2.2,
+   "added_sugar": 0.8,
+   "total_fat": 33.7,
+   "saturated_fat": 7.7,
+   "sodium": 796.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8901491100519_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491100519",
+  "ingredients_text": "Cereal Products (66%) (Rice Meal (43.5%), Corn Meal (23%)), Edible Vegetable Oil (Palmolein),*Seasoning (~Spices and Condiments, lodised Salt, Sugar, Flavour (Natural and Nature Identical Flavouring Substances), Black Salt, Tomato Powder, Acidity Regulators (330, 296, 334), Colour(160c), Maltodextrin) , Gram Meal (0.5%).",
+  "ins": [
+   "160c",
+   "296",
+   "330",
+   "334"
+  ]
+ },
+ "8901262010016_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901262010016",
+  "nutrients_per_100g": {
+   "energy": 724.0,
+   "protein": 1.0,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 80.0,
+   "saturated_fat": 48.0,
+   "sodium": 836.0
+  },
+  "serving_size_g": 100.0
+ },
+ "8901262010016_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901262010016",
+  "ingredients_text": "Butter, common salt. CONTAINS PERMITTED NATURAL COLOUR [ANNATTO]",
+  "ins": [
+   "160b"
+  ]
+ },
+ "8901262200196_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901262200196",
+  "ingredients_text": "Milk solids, water, iodised salt, spices & condiments (1%), stabilizer [460(i)]. Allergen Information: Contains milk.",
+  "ins": [
+   "460"
+  ]
+ },
+ "8906010502119_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010502119",
+  "nutrients_per_100g": {
+   "energy": 551.0,
+   "protein": 6.8,
+   "total_sugar": 1.0,
+   "added_sugar": 0.0,
+   "total_fat": 32.7,
+   "saturated_fat": 15.0,
+   "sodium": 400.0
+  },
+  "serving_size_g": 25.0
+ },
+ "8906010502119_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010502119",
+  "ingredients_text": "Rice meal (43%), edible vegetable oil (palmolein, rice bran), corn meal (13%), chickpea flour, edible common salt, chilli powder, black salt, maltodextrin, dehydrated vegetable powder (garlic, onion, lemon), hydrolyzed vegetable protein (soya), acidity regulator (INS 330), flavour enhancer (INS 627, INS 631), yeast extract, oregano, anticaking agent (INS 551), natural & nature identical flavouring substances (chilli, lemon), paprika extract (INS 160c).",
+  "ins": [
+   "160c",
+   "330",
+   "551",
+   "627",
+   "631"
+  ]
+ },
+ "8901764032707_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764032707",
+  "ingredients_text": "CARBONATED WATER, SUGAR, ACIDITY REGULATORS (330,331(ii)), PRESSERVATIVE (211) & SWEETENER (960).",
+  "ins": [
+   "211",
+   "330",
+   "331",
+   "960"
+  ]
+ },
+ "8906010502294_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010502294",
+  "nutrients_per_100g": {
+   "energy": 557.0,
+   "protein": 9.0,
+   "total_sugar": 0.1,
+   "added_sugar": 0.0,
+   "total_fat": 30.9,
+   "saturated_fat": 14.0,
+   "sodium": 716.0
+  }
+ },
+ "8906010502294_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010502294",
+  "ingredients_text": "CORN (74%), EDIBLE VEGETABLE OIL (PALMOLEIN, RICE BRAN), EDIBLE COMMON SALT, CHILLI POWDER, BLACK SALT, MALTODEXTRIN, DEHYDRATED VEGETABLE POWDER (GARLIC, ONION, LEMON), HYDROLYZED VEGETABLE PROTEIN (SOYA), ACIDITY REGULATOR (INS 330), FLAVOUR ENHANCER (INS 627, INS 631), YEAST EXTRACT, OREGANO, ANTICAKING AGENT (INS 551), NATURAL & NATURE IDENTICAL FLAVOURING SUBSTANCES (CHILLI, LEMON), PAPRIKA EXTRACT (INS 160C).",
+  "ins": [
+   "160c",
+   "330",
+   "551",
+   "627",
+   "631"
+  ]
+ },
+ "8906010500078_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500078",
+  "nutrients_per_100g": {
+   "energy": 589.0,
+   "protein": 15.2,
+   "total_sugar": 8.0,
+   "added_sugar": 2.975,
+   "total_fat": 38.9,
+   "saturated_fat": 14.0,
+   "sodium": 404.0
+  }
+ },
+ "8906010500078_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500078",
+  "ingredients_text": "POTATO (75%) ROASTED PEANUT (12%), EDIBLE VEGETABLE OIL, SUGAR, ROCK SALT, SPICES & CONDIMENTS (CHILLI, TURMERIC, DRY MANGO, CLOVE, CAROM SEED, CARDAMOM NUTMEG, MACE, BAY LEAVES).",
+  "ins": []
+ },
+ "8901491366052_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491366052",
+  "nutrients_per_100g": {
+   "energy": 555.0,
+   "protein": 6.0,
+   "total_sugar": 1.0,
+   "added_sugar": 5.0,
+   "total_fat": 34.5,
+   "saturated_fat": 16.0,
+   "sodium": 892.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8901491366052_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491366052",
+  "ingredients_text": "Cereal Products (67%) (Corn Meal (53%). Rice Meal), Edible Vegetable Oil (Palmolein), ++Seasoning (Sugar, lodised Salt, Maltodextrin, &quot;Spices and Condiments, Milk Solids, Cheese, Salt Substitute (Potassium Chloride), Flavour (Natural and Nature Identical Flavouring Substances), Flavour Enhancers (627, 631), Acidity Regulators (296, 330), Emulsifying & Stabilising Agent (331 (iii), 471, 327), Gram Meal, Firming Agent (170(i)), lodised Salt. **As flavouring agent. ~Contains Onion and Garlic ALLERGEN ADVICE: Contains Soy, Milk, Wheat",
+  "ins": [
+   "170",
+   "296",
+   "327",
+   "330",
+   "331",
+   "471",
+   "627",
+   "631"
+  ]
+ },
+ "8901719135248_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719135248",
+  "nutrients_per_100g": {
+   "energy": 489.0,
+   "protein": 6.8,
+   "total_sugar": 19.6,
+   "added_sugar": 91.1,
+   "total_fat": 19.9,
+   "saturated_fat": 9.4,
+   "sodium": 371.0
+  },
+  "serving_size_g": 100.0
+ },
+ "8901719135248_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719135248",
+  "ingredients_text": "REFINED WHEAT FLOUR (MAIDA), REFINED OILS (PALMOLEIN AND PALM), SUGAR (19.1%), RAISING AGENTS [ 503 (ii), 10 (ii), 341 (i) ], INVERT SUGAR SYRUP, IODISED SALT(0.9%) YEAST, ACIDITY REGULATORS [270,296], FLOUR TREATMENT AGENTS [223,1101 (ii),1100(i)], EMULSIFIER OF VEGETABLE ORIGIN [472e] CONTAINS ADDED FLAVOURS (ARTIFICIAL FLAVOURING SUBSTANCE-VANILLA, BUT ER)",
+  "ins": [
+   "1100",
+   "1101",
+   "223",
+   "270",
+   "296",
+   "341",
+   "503"
+  ]
+ },
+ "8906010501570_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010501570",
+  "ingredients_text": "POTATO (84%), EDIBLE VEGETABLE OIL (CONTAINS ONE OR MORE OF THE FOLLOWINGS: PALMOLEIN, GROUNDNUT), **SEASONING [SUGAR, MALTODEXTRIN, SALT, SPICES & CONDIMENTS (CHILLI (0.5%), PEPPER), DEHYDRATED VEGETABLE POWDER (ONION, GARLIC, TOMATO), BLACK SALT, ACIDITY REGULATOR (INS 330, INS 296, INS 334), MILK SOLIDS (0.1%), HYDROLYZED VEGETABLE PROTEIN SOYA), ANTICAKING AGENT (INS 551), FLAVOUR ENHANCER (INS 627, INS 631) FLAVOUR (NATURAL & NATURE IDENTICAL FLAVOURING SUBSTANCES), PAPRIKA EXTRACT (INS 160C), STABILIZER (INS 340), EMULSIFIER (INS 470)]",
+  "ins": [
+   "160c",
+   "296",
+   "330",
+   "334",
+   "340",
+   "470",
+   "551",
+   "627",
+   "631"
+  ]
+ },
+ "8996001312506_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8996001312506",
+  "nutrients_per_100g": {
+   "energy": 491.0,
+   "protein": 7.7,
+   "total_sugar": 16.5,
+   "added_sugar": 15.8,
+   "total_fat": 22.8,
+   "saturated_fat": 15.3,
+   "sodium": 543.0
+  },
+  "serving_size_g": 18.0
+ },
+ "8996001312506_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8996001312506",
+  "ingredients_text": "Refined Wheat Flour Edible Vegetable Oil (Palmolein) Sugar (15.8%), Whey Powder, Glucose Syrup, Milk Solids (1.67%)(SMP), Cheese Powder (Cheese, Maltodextrin)(1.62%), Tapioca Starch, Leavening Agent (E503(ii), E500(ii)), Edible Common Salt, Baker's Yeast, Malt Extract (0.42%), Butter, Artificial Flavouring Substance (Cheese), Emulsifier (Soy Lecithin E322(i)), Vitamin Premix (Thiamine Mononitrate, Riboflavin, Pyridoxine Hydrochloride, Cyanocobalamin), Permitted Synthetic Food Colour (E102, E110).",
+  "ins": [
+   "102",
+   "110",
+   "322",
+   "322(i)",
+   "500",
+   "500(ii)",
+   "503",
+   "503(ii)"
+  ]
+ },
+ "8901058005233_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901058005233",
+  "nutrients_per_100g": {
+   "energy": 438.0,
+   "protein": 6.4,
+   "total_sugar": 35.1,
+   "added_sugar": 28.9,
+   "total_fat": 24.8,
+   "saturated_fat": 24.5,
+   "sodium": 97.4
+  },
+  "serving_size_g": 11.9
+ },
+ "8901058005233_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901058005233",
+  "ingredients_text": "Sugar, Milk Solids. Fractionated vegetable Fat, Hydrogenated Vegetable fats, Refined Wheat flour (Maida), Cocoa solids (4.5%), Emulsifier (Soya lecithin), Yeast, Raising agent, Artificial flavouring substance (vanilla), Iodised salt, Flour treatment agent (516) and Nature Identical flavoring substance",
+  "ins": [
+   "322",
+   "322(i)",
+   "516"
+  ]
+ },
+ "8902080104581_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8902080104581",
+  "nutrients_per_100g": {
+   "energy": 43.0,
+   "protein": 0.0,
+   "total_sugar": 10.9,
+   "added_sugar": 10.9,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 3.0
+  },
+  "serving_size_g": 200.0
+ },
+ "8902080104581_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8902080104581",
+  "ingredients_text": "CARBONATED WATER, SUGAR, COLOUR (150d), ACIDITY REGULATOR (338), CAFFEINE (10 mg/100g), FLAVOUR (NATURAL FLAVOURING SUBSTANCES), STABILIZER (436). CONTAINS CAFFEINE",
+  "ins": [
+   "150d",
+   "338",
+   "436"
+  ]
+ },
+ "8901063023901_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063023901",
+  "nutrients_per_100g": {
+   "energy": 445.0,
+   "protein": 8.4,
+   "total_sugar": 21.9,
+   "added_sugar": 20.0,
+   "total_fat": 10.7,
+   "saturated_fat": 5.2,
+   "sodium": 319.0
+  },
+  "serving_size_g": 15.0
+ },
+ "8901063023901_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063023901",
+  "ingredients_text": "REFINED WHEAT FLOUR (MAIDA)(73%), SUGAR, REFINED PALM OIL, INVERT SUGAR SYRUP, MILK SOLIDS, RAISING AGENTS [503(ii) & 500 (ii)], IODIZED SALT, EMULSIFIER(472e), CALCIUM SALT, DOUGH CONDITIONER(223), VITAMINS*, FERROUS SALT AND POTASSIUM IODATE. CONTAINS PERMITTED NATURAL COLOUR (150d) AND ADDED FLAVOURS NATURE IDENTICAL & ARTIFICIAL (MILK & VANILLA) FLAVOURING SUBSTANCES] (Numbers in brackets as per International Numbering System) CONTAINS WHEAT, MILK AND SULPHITE.",
+  "ins": [
+   "150d",
+   "223",
+   "472e",
+   "500",
+   "503"
+  ]
+ },
+ "8901030921797_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901030921797",
+  "nutrients_per_100g": {
+   "energy": 133.0,
+   "protein": 1.1,
+   "total_sugar": 55.2,
+   "total_fat": 0.4,
+   "saturated_fat": 0.03,
+   "sodium": 948.0
+  }
+ },
+ "8901030921797_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901030921797",
+  "ingredients_text": "water, tomato paste (28%), sugar, iodised salt, acidity regulator - E260, stabilizers - E1422, E415, preservative - E211, onion powder, garlic powder, spices, condiments",
+  "ins": [
+   "1422",
+   "211",
+   "260",
+   "415"
+  ]
+ },
+ "8901719135118_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719135118",
+  "nutrients_per_100g": {
+   "energy": 492.0,
+   "protein": 7.9,
+   "total_sugar": 8.4,
+   "added_sugar": 7.8,
+   "total_fat": 20.9,
+   "saturated_fat": 9.7,
+   "sodium": 0.0
+  }
+ },
+ "8901719135118_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719135118",
+  "ingredients_text": "Biscuit",
+  "ins": []
+ },
+ "8901063162532_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063162532",
+  "nutrients_per_100g": {
+   "energy": 445.0,
+   "protein": 7.9,
+   "total_sugar": 21.2,
+   "added_sugar": 20.8,
+   "total_fat": 10.6,
+   "saturated_fat": 5.1,
+   "sodium": 0.0
+  }
+ },
+ "3948764061257_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "3948764061257",
+  "ingredients_text": "carbonated water, caramel color, aspartame, phosphoric acid, potassium benzoate, natural flavors, citric acid, and caffeine",
+  "ins": [
+   "150c",
+   "212",
+   "330",
+   "338",
+   "951"
+  ]
+ },
+ "89080153_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "89080153",
+  "nutrients_per_100g": {
+   "energy": 166.0,
+   "protein": 4.2,
+   "added_sugar": 0.0,
+   "total_fat": 2.9,
+   "sodium": 10916.0
+  },
+  "serving_size_g": 6.0
+ },
+ "89080153_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "89080153",
+  "ingredients_text": "Mixed spices (38.7%) (Red chilli powder (7%), Onion powder Cumin powder (5.2%), Garlic powder Coriander powder, Capsicum extract, Turmeric powder (3.5%), Aniseed (1.4%), Black pepper powder (0.9%), Fenugreek powder (0.7%), Ginger powder, Clove powder (0.3%), Green cardamom powder (0.3%), Nutmeg powder (0.3%). Coriander extract & Cumin extract) Salt Sugar Flavour enhancer (635), Palm oil, Edible starch, Balm Acidity regulator (330), Minerals&quot;, Caramel salt mix (Salt, Colour (150d) & Palm oil) and Vitamin A.",
+  "ins": [
+   "150d",
+   "330",
+   "635"
+  ]
+ },
+ "8901764032905_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764032905",
+  "ingredients_text": "CARBONATED WATER, SUGAR, ACIDITY REGULATORS (330, 331(iii)), PRESERVATIVE (211), SWEETENER (960), FLAVOURS (NATURAL FLAVOURING SUBSTANCES).",
+  "ins": [
+   "211",
+   "330",
+   "331",
+   "960"
+  ]
+ },
+ "8904272600291_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904272600291",
+  "nutrients_per_100g": {
+   "energy": 20.0,
+   "protein": 0.1,
+   "total_sugar": 4.9,
+   "added_sugar": 0.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 21.0
+  },
+  "serving_size_g": 100.0
+ },
+ "8904272600291_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904272600291",
+  "ingredients_text": "Water and Coconut Water Concentrate (9.6%). CONTAINS PERMITTED CLASS II PRESERVATIVES (INS202)",
+  "ins": [
+   "202"
+  ]
+ },
+ "8901764092305_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764092305",
+  "nutrients_per_100g": {
+   "energy": 54.0,
+   "protein": 0.0,
+   "total_sugar": 13.0,
+   "added_sugar": 8.89,
+   "total_fat": 0.0,
+   "sodium": 400.0
+  }
+ },
+ "8901764092305_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764092305",
+  "ingredients_text": "WATER, MANGO PULP (19.5%), SUGAR, ACIDITY REGULATOR (330), ANTIOXIDANT(300) AND PRESERVATIVE (202) CONTAINS PERMITTED SYNTHETIC FOOD COLOUR (110) AND ADDED MANGO FLAVOURS (NATURAL, NATURE-IDENTICAL AND ARTIFICIAL FLAVOURING SUBSTANCES).",
+  "ins": [
+   "110",
+   "300",
+   "330"
+  ]
+ },
+ "8901595862962_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901595862962",
+  "nutrients_per_100g": {
+   "energy": 177.0,
+   "protein": 0.0,
+   "total_sugar": 6.667,
+   "added_sugar": 2.0,
+   "total_fat": 10.0,
+   "saturated_fat": 3.333,
+   "sodium": 2266.667
+  },
+  "serving_size_g": 15.0
+ },
+ "8901595862962_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901595862962",
+  "ingredients_text": "Water, Sunflower Oil, Sugar, Ginger, Salt, Chilli, Garlic, Onion, Corn Starch, Flavour Enhancer (E635), Thickener (E1422), Acidity Regulator (E260), Spices (Whte Pepper, Schezwan Pepper), Preservatives (E202, E211). Celery, Soy Sauce Powder (Soybean, Wheat, Salt).",
+  "ins": [
+   "1422",
+   "202",
+   "211",
+   "260",
+   "635"
+  ]
+ },
+ "8901262260121_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901262260121",
+  "nutrients_per_100g": {
+   "energy": 62.0,
+   "protein": 3.0,
+   "total_sugar": 4.7,
+   "added_sugar": 0.0,
+   "total_fat": 3.5,
+   "saturated_fat": 2.1,
+   "sodium": 40.0
+  },
+  "serving_size_g": 200.0
+ },
+ "8901262260121_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901262260121",
+  "ingredients_text": "PASTEURISED HOMOGENISED TONED MILK",
+  "ins": []
+ },
+ "8906010500863_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500863",
+  "nutrients_per_100g": {
+   "energy": 616.0,
+   "protein": 20.2,
+   "total_sugar": 3.1,
+   "added_sugar": 3.1,
+   "total_fat": 44.2,
+   "saturated_fat": 11.4,
+   "sodium": 1109.0
+  }
+ },
+ "8906010500863_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500863",
+  "ingredients_text": "Peanut (70%), chickpea flour (13%), edible vegetable oil (contains one or more of the followings: palmolein, rice bran, corn, cottonseed), corn flour, black gram flour, seasoning (edible common salt, spices & condiments (chilli, cumin, black pepper, carom seed), dehydrated vegetable powder (garlic, onion, lemon (0.3%)), maltodextrin, hydrolyzed vegetable protein (soya), acidity regulator (INS 330), yeast extract, flavour enhancer (INS 627, INS 631), anticaking agent (INS 551), flavour (natural & nature identical flavouring substances)).",
+  "ins": [
+   "330",
+   "551",
+   "627",
+   "631"
+  ]
+ },
+ "8901491361026_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491361026",
+  "nutrients_per_100g": {
+   "energy": 558.0,
+   "protein": 6.4,
+   "total_sugar": 1.0,
+   "added_sugar": 0.0,
+   "total_fat": 34.7,
+   "saturated_fat": 15.6,
+   "sodium": 892.0
+  },
+  "serving_size_g": 50.0
+ },
+ "8901491361026_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491361026",
+  "ingredients_text": "Cereal Products(61%)(Rice Meal(42%),Corn Meal(19%),Edible vegetable oil(palmolein,sesame oil),*Seasoning(~spices and condiments,iodised salt,maltodextrin,sugar,black salt,acidity regulators(330,296,334),tomato powder,hydrolysed soy protein,flavour(natiral and nature identitical flavouring substances),Dxtrose,emulsfier(414),milk solids,edibile starch,flavour enhancers(627&631)),Gram meal(3%)\r\n*as flavouring agent . ~contains onion and garlic",
+  "ins": [
+   "296",
+   "330",
+   "334",
+   "414",
+   "631"
+  ]
+ },
+ "8901764061257_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764061257",
+  "nutrients_per_100g": {
+   "energy": 0.0,
+   "protein": 0.0,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 8.3
+  },
+  "serving_size_g": 200.0
+ },
+ "8901764061257_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764061257",
+  "ingredients_text": "CARBONATED WATER, ACIDITY REGULATOR (338), SWEETENERS (951,950), PRESERVATIVE (211), CAFFEINE. CONTAINS PERMITTED NATURAL COLOUR (150d) AND ADDED FLAVOURS (NATURAL FLAVOURING SUBSTANCÉS).",
+  "ins": [
+   "150d",
+   "211",
+   "338",
+   "950",
+   "951"
+  ]
+ },
+ "8906010500481_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500481",
+  "nutrients_per_100g": {
+   "energy": 556.0,
+   "protein": 6.5,
+   "total_sugar": 6.0,
+   "added_sugar": 0.0,
+   "total_fat": 33.8,
+   "saturated_fat": 16.0,
+   "sodium": 691.0
+  }
+ },
+ "8906010500481_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500481",
+  "ingredients_text": "Potato",
+  "ins": []
+ },
+ "8901764042706_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764042706",
+  "ingredients_text": "CARBONATED WATER, SUGAR,ACIDITY REGULATOR (E 338), CAFFEINE(8.3 mg/100 g), SWEETENER (E 960), COLOUR (E 150d),ARTIFICIAL (COLA) FLAVORING SUBSTANCES)",
+  "ins": [
+   "100",
+   "150d",
+   "338",
+   "960"
+  ]
+ },
+ "8904004402636_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004402636",
+  "nutrients_per_100g": {
+   "energy": 556.0,
+   "protein": 7.4,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 34.17,
+   "saturated_fat": 15.15,
+   "sodium": 377.0
+  },
+  "serving_size_g": 20.0
+ },
+ "3948764032707_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "3948764032707",
+  "ingredients_text": "CARBONATED WATER, SUGAR, ACIDITY REGULATORS (330, 331), PRESERVATIVE SWEETENER (960), FLAVOURS (NATURAL FLAVOURING SUBSTANCES).",
+  "ins": [
+   "330",
+   "331",
+   "960"
+  ]
+ },
+ "8906032018513_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906032018513",
+  "nutrients_per_100g": {
+   "energy": 468.0,
+   "protein": 7.2,
+   "total_sugar": 24.0,
+   "added_sugar": 22.0,
+   "total_fat": 17.0,
+   "saturated_fat": 8.3,
+   "sodium": 349.0
+  },
+  "serving_size_g": 10.0
+ },
+ "8906032018513_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906032018513",
+  "ingredients_text": "Wheat Flour (Atta )- 58.6%, Edible Vegetable Oil (Palm), Sugar, Liquid Glucose, Milk Solids (1.7%), lodized Salt, Leavening agents [INS-500(ii), INS 503(ii), INS - 341(1), Cheese, Dough Conditioner (INS 223), Antioxidant (INS 319), Emulsifier [INS 322). Natural, Nature Identical Artificial Flavouring Substances (Milk & Vanilla). CONTAINS WHEAT, MILK, SOY, SULPHITE",
+  "ins": [
+   "223",
+   "319",
+   "322",
+   "341",
+   "500",
+   "500(ii)",
+   "503",
+   "503(ii)"
+  ]
+ },
+ "8901764042300_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764042300",
+  "nutrients_per_100g": {
+   "energy": 42.0,
+   "protein": 0.0,
+   "total_sugar": 10.4,
+   "added_sugar": 5.2,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 0.81
+  }
+ },
+ "8901764042300_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764042300",
+  "ingredients_text": "CARBONATED WATER, SUGAR, ACIDITY REGULATOR (330 CAFFEINE (8.1 mg/100 g), SWEETENER (960), COLOUR (150 d), FLAVOURS NATURAL, NATURE-IDENTICAL & ARTIFICIAL (COLA) FLAVOURING SUBSTANCES).",
+  "ins": [
+   "100",
+   "150",
+   "960"
+  ]
+ },
+ "8901725118938_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901725118938",
+  "nutrients_per_100g": {
+   "energy": 546.0,
+   "protein": 5.5,
+   "total_sugar": 1.7,
+   "added_sugar": 0.0,
+   "total_fat": 32.8,
+   "saturated_fat": 15.5,
+   "sodium": 738.4
+  },
+  "serving_size_g": 20.0
+ },
+ "8901725118938_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901725118938",
+  "ingredients_text": "chili powder extra",
+  "ins": []
+ },
+ "8901764032301_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764032301",
+  "nutrients_per_100g": {
+   "energy": 40.0,
+   "protein": 0.0,
+   "total_sugar": 9.8,
+   "added_sugar": 9.8,
+   "total_fat": 0.0,
+   "sodium": 14.0
+  },
+  "serving_size_g": 200.0
+ },
+ "8901764032301_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764032301",
+  "ingredients_text": "CARBONATED WATER, SUGAR, ACIDITY REGULATORS (330, 331(iii)), PRESERVATIVE (211), SWEETENER (960), FLAVOURS (NATURAL FLAVOURING SUBSTANCES).",
+  "ins": [
+   "211",
+   "330",
+   "331",
+   "960"
+  ]
+ },
+ "8906010500016_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500016",
+  "nutrients_per_100g": {
+   "energy": 554.0,
+   "protein": 7.7,
+   "total_sugar": 0.8,
+   "added_sugar": 0.0,
+   "total_fat": 32.9,
+   "saturated_fat": 15.7,
+   "sodium": 385.0
+  },
+  "serving_size_g": 30.0
+ },
+ "8906010500016_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500016",
+  "ingredients_text": "Potato (89%), Edible Vegetable Oil (Palmolein), Iodized Salt (0.4%).",
+  "ins": []
+ },
+ "8906010500214_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500214",
+  "ingredients_text": "PUFFED RICE (50%), CHICKPEA FLOUR (24%), EDIBLE VEGETABLE OIL (PALMOLEIN, RICE BRAN, CORN), RICE FLOUR, EDIBLE COMMON SALT, SPICES&CONDIMENTS (TURMERIC, CHILLI, CLOVE, GINGER, ASAFOETIDA, CURRY LEAVES), REFINED WHEAT FLOUR (MAIDA), GUM ACACIA.",
+  "ins": [
+   "414"
+  ]
+ },
+ "8901719105913_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719105913",
+  "nutrients_per_100g": {
+   "energy": 479.0,
+   "protein": 5.9,
+   "total_sugar": 32.2,
+   "added_sugar": 26.55,
+   "total_fat": 18.0,
+   "saturated_fat": 9.4,
+   "sodium": 0.0
+  },
+  "serving_size_g": 100.0
+ },
+ "8901719105913_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719105913",
+  "ingredients_text": "Refined wheat flour (maida), chocolate 23% (sugar, cocoa solids, cocoa butter, dextrose), sugar, refined palm oil, invert sugar syrup, raising agent, cocoa solids, iodised salts",
+  "ins": []
+ },
+ "8901030831690_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901030831690",
+  "nutrients_per_100g": {
+   "energy": 285.0,
+   "protein": 0.3,
+   "total_sugar": 68.1,
+   "added_sugar": 50.0,
+   "total_fat": 0.1,
+   "saturated_fat": 0.0,
+   "sodium": 51.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8901030831690_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901030831690",
+  "ingredients_text": "SUGAR, MIXED FRUIT PULP BLEND - 60% (PAPAYA PULP, PEAR PULP, APPLE JUICE, BANANA PULP, PINEAPPLE JUICE, ORANGE JUICE, MANGO PULP, GRAPE JUICE), ACIDITY REGULATOR E330, THICKENER E440, IODISED SALT, VITAMINS & MINERAL, PRESERVATIVE-E202, NATURAL FLAVOURING SUBSTANCES, FOOD COLOUR-E122.",
+  "ins": [
+   "122",
+   "202",
+   "330",
+   "440"
+  ]
+ },
+ "3948764042904_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "3948764042904",
+  "nutrients_per_100g": {
+   "energy": 42.0,
+   "protein": 0.0,
+   "total_sugar": 10.4,
+   "added_sugar": 10.4,
+   "total_fat": 0.0,
+   "sodium": 0.81
+  },
+  "serving_size_g": 200.0
+ },
+ "8904004400731_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004400731",
+  "nutrients_per_100g": {
+   "energy": 569.0,
+   "protein": 8.97,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 37.48,
+   "saturated_fat": 16.42,
+   "sodium": 984.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8904004400731_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004400731",
+  "ingredients_text": "Potato, Edible Vegetable Oil (Palmolein, Cotton Seed, Corn, Sunflower, Rice Bran), Bengal Gram Flour (Besan), Potato Flakes, Potato Starch, Tapioca Starch, Tepary Beans (Moth Dal) Flour, lodised Salt, Red Chilli Powder, Black Salt, Acidity Regulator (INS 330), Black Pepper, Clove, Dried Ginger Powder, Dried Garlic Powder, Cumin Powder, Bay Leaf, Nutmeg, Cinnamon, Turmeric, Mint Leaves, Natural Flavours & Natural Flavouring Substances & Nature Identical Flavouring Substances. \nAllergen: May Contains Wheat, Milk, Nut & Soy.",
+  "ins": [
+   "330"
+  ]
+ },
+ "8906032018520_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906032018520",
+  "nutrients_per_100g": {
+   "energy": 468.0,
+   "protein": 7.2,
+   "total_sugar": 24.0,
+   "added_sugar": 22.0,
+   "total_fat": 17.0,
+   "saturated_fat": 8.3,
+   "sodium": 349.0
+  }
+ },
+ "8904004400236_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004400236",
+  "nutrients_per_100g": {
+   "energy": 554.0,
+   "protein": 7.46,
+   "total_sugar": 1.86,
+   "added_sugar": 1.86,
+   "total_fat": 38.21,
+   "saturated_fat": 18.56,
+   "sodium": 0.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8904004400236_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004400236",
+  "ingredients_text": "Tapioca Starch, Edible Vegetable Oil (Palmolein, Cotton Seed, Corn, Sunflower, Rice Bran), Soya Flour (9%), Split Pulse Urad (Urad Dal) Flour, Mixed Spices (Refined Sugar, lodised Salt, Maltodextrin, Black Salt, Red Chilli Powder, Dried Mango Powder, Onion Powder, Glucose Powder, Preservative (INS 262 i), Coriander Powder, Cumin Powder, Fennel, Whey Powder, Ginger Powder, Garlic Powder, Clove Powder, Yeast Extract, Pipal, Black Pepper, Acidity Regulator (INS 296), Flavour Enhancer (INS 627, INS 631), Turmeric Powder, Anticaking Agent (INS 551), Bay Leaves, Acidity Regulator (INS 330), Colour (INS 160 c), Nutmeg, Capsicum Powder, Cinnamon & Asafoetida), Hydrogenated Vegetable Oil (Vanaspati), Natural Flavouring Substance And Nature Identical Flavouring Substance Allergen: Contains Soy & Milk May Contains Wheat & Nut.",
+  "ins": [
+   "160c",
+   "262",
+   "262(i)",
+   "296",
+   "330",
+   "551",
+   "627",
+   "631"
+  ]
+ },
+ "8904004403718_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004403718",
+  "nutrients_per_100g": {
+   "energy": 476.0,
+   "protein": 21.31,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 20.93,
+   "saturated_fat": 5.64,
+   "sodium": 390.0
+  },
+  "serving_size_g": 100.0
+ },
+ "8904004403718_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004403718",
+  "ingredients_text": "Split Pulse Moong (Moong Dal) (77 %), Cotton Seed Oil Refined & lodised Salt.",
+  "ins": []
+ },
+ "8901499008169_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901499008169",
+  "ingredients_text": "Multigrain Flour Mix (64.8%) (Wheat Flour (Atta) (55.8%), Sorghum (Jowar) Flour (3%), Rice Flour (3 Corn Meal (3%)), Sugar, Cocoa Solids (5.3%), Minerals, Cereal Extract, lodized Salt, Colours (INS 150a, INS 150d), Edible Vegetable Oil (Palmolein), Flavours (Nature Identical & Artificial (Cream)), Vitamins, Antioxidant (INS 307b). ALLERGEN DECLARATION: CONTAINS WHEAT & BARLEY. MAY CONTAIN SOY, MILK, OATS & NUTS.",
+  "ins": [
+   "150a",
+   "150d",
+   "307b"
+  ]
+ },
+ "3948764032301_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "3948764032301",
+  "nutrients_per_100g": {
+   "energy": 49.0,
+   "protein": 0.0,
+   "total_sugar": 11.7,
+   "added_sugar": 11.7,
+   "total_fat": 0.0
+  },
+  "serving_size_g": 200.0
+ },
+ "3948764032301_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "3948764032301",
+  "ingredients_text": "CARBONATED WATER, SUGAR, ACIDITY REGULATORS (330, 331(iii)), PRESERVATIVE (211), FLAVOURS (NATURAL FLAVOURING SUBSTANCES).",
+  "ins": [
+   "211",
+   "330",
+   "331"
+  ]
+ },
+ "8901491101844_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491101844",
+  "nutrients_per_100g": {
+   "energy": 538.982,
+   "protein": 6.9,
+   "total_sugar": 2.5,
+   "added_sugar": 0.48,
+   "total_fat": 33.1,
+   "saturated_fat": 14.5,
+   "sodium": 826.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8901491101844_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491101844",
+  "ingredients_text": "potato, edible vegetable oil (sunflower oil, corn oil, and/or canola oil), spices and condiments (onion powder, chilli powder, dry mango powder, coriander powder, ginger powder, garlic powder, black pepper powder, turmeric powder, cumin powder, salt, black salt, sugar, tomato powder, citric acid, tartaric acid, natural flavors (e160b)",
+  "ins": [
+   "160b",
+   "330",
+   "334"
+  ]
+ },
+ "8901719117183_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719117183",
+  "nutrients_per_100g": {
+   "energy": 474.0,
+   "protein": 6.0,
+   "total_sugar": 32.6,
+   "added_sugar": 32.3,
+   "total_fat": 17.0,
+   "saturated_fat": 11.2,
+   "sodium": 120.0
+  },
+  "serving_size_g": 16.5
+ },
+ "8901719117183_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719117183",
+  "ingredients_text": "REFINED WHEAT FLOUR (MAIDA), SUGAR, CHOCO CHIPS (17.3%) [SUGAR, EDIBLE VEGETABLE FAT (HYDROGENATED OILS), COCOA SOLIDS DEXTROSE, EMULSIFIER (SOY LECITHIN) AND ARTIFICIAL FLAVOURING SUBSTANCES (VANILLA), REFINED PALM OIL, CHOCOLATE (5.8%) [SUGAR, COCOA SOLIDS COCOA BUTTER, DEXTROSE, EMULSIFIER (SOY LECITHIN) AND ARTIFICIAL FLAVOURING SUBSTANCES - (VANILLA)], INVERT SUGAR SYRUP, RAISING AGENTS [503(ii), 500(ii)], COCOA SOLIDS, IODISED SALT, ARTIFICIAL (VANILLA) FLAVOURING SUBSTANCES AND EMULSIFIER OF VEGETABLE ORIGIN [472e]. \n\nCONTAINS: WHEAT, SOY",
+  "ins": [
+   "322",
+   "322(i)",
+   "472e",
+   "500",
+   "503"
+  ]
+ },
+ "8904004403732_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004403732",
+  "nutrients_per_100g": {
+   "energy": 476.0,
+   "protein": 21.31,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 20.93,
+   "saturated_fat": 5.64,
+   "sodium": 390.0
+  },
+  "serving_size_g": 50.0
+ },
+ "8904004403732_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004403732",
+  "ingredients_text": "Split Pulse Moong (Moong Dal) (77%), Refined Cotton Seed Oil & lodised Salt.",
+  "ins": []
+ },
+ "6291100213146_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "6291100213146",
+  "nutrients_per_100g": {
+   "energy": 325.0,
+   "protein": 4.4,
+   "total_sugar": 66.4,
+   "added_sugar": 0.0,
+   "total_fat": 0.4,
+   "saturated_fat": 0.0,
+   "sodium": 9.7
+  },
+  "serving_size_g": 100.0
+ },
+ "8901262010320_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901262010320",
+  "nutrients_per_100g": {
+   "energy": 724.0,
+   "protein": 1.0,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 80.0,
+   "saturated_fat": 48.0,
+   "sodium": 0.0
+  },
+  "serving_size_g": 10.0
+ },
+ "8901262010320_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901262010320",
+  "ingredients_text": "Butter, iodized salt, natural colour (annatto)",
+  "ins": [
+   "160b"
+  ]
+ },
+ "5999884034469_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "5999884034469",
+  "ingredients_text": "Water, Sugar, Acidulant (Citric Acid); Carbon Dioxide; Taurine (0.4%); Acidity Regulator (Sodium Citrates); Caffeine (0.03%): Artificial Flavour (Mixed Fruit); Colour (Ammonia Caramel); Vitamins [Niacin (Vitamin B3), Pantothenic Acid (Vitamin B5), Vitamin B6, Vitamin B2, Vitamin B12",
+  "ins": []
+ },
+ "8901719135217_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719135217",
+  "nutrients_per_100g": {
+   "energy": 489.0,
+   "total_sugar": 19.6,
+   "added_sugar": 20.794,
+   "total_fat": 19.9,
+   "saturated_fat": 9.4,
+   "sodium": 371.0
+  }
+ },
+ "8901719135217_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719135217",
+  "ingredients_text": "REFINED WHEAT FLOUR (MAIDA), REFINED OILS (PALM AND PALMOLEIN), SUGAR (17%), RAISING AGENTS [ 503 (ii), 500 (ii),341 (i) ], INVERT SUGAR SYRUP, IODISED SALT (0.9%), YEAST, ACIDITY REGULATORS [ 270, 296 ], FLOUR TREATMENT AGENTS [223, 1101 (ii), 1100(i) ], EMULSIFIER OF VEGETABLE ORIGIN [DIACETYLTARTARIC AND FATTY ACID ESTERS OF GLYCEROL ] CONTAINS ADDED FLAVOURS (ARTIFICIAL FLAVOURING SUBSTANCES - VANILLA, BUTTER).",
+  "ins": [
+   "1100",
+   "1101",
+   "223",
+   "270",
+   "296",
+   "341",
+   "500",
+   "503"
+  ]
+ },
+ "8901030902932_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901030902932",
+  "ingredients_text": "WATER, TOMATO PASTE (28%), SUGAR, IODISED SALT ACIDITY REGULATOR-E260, STABILIZERS-E1422, E415, PRESERVATIVE-E211, ONION POWDER, GARLIC POWDER, SPICES AND CONDIMENTS.",
+  "ins": [
+   "1422",
+   "211",
+   "260",
+   "415"
+  ]
+ },
+ "8901491103794_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491103794",
+  "nutrients_per_100g": {
+   "energy": 407.0,
+   "protein": 11.8,
+   "total_sugar": 1.8,
+   "total_fat": 9.5,
+   "saturated_fat": 1.9,
+   "sodium": 9.5
+  },
+  "serving_size_g": 40.0
+ },
+ "8901491103794_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491103794",
+  "ingredients_text": "ROLLED OAT FLAKES ALLERGEN ADVICE: MAY CONTAIN WHEAT, BARLEY.",
+  "ins": []
+ },
+ "8901499010513_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901499010513",
+  "nutrients_per_100g": {
+   "energy": 955.0,
+   "protein": 8.1,
+   "total_sugar": 21.8,
+   "added_sugar": 32.0,
+   "total_fat": 5.1,
+   "saturated_fat": 0.9,
+   "sodium": 140.0
+  },
+  "serving_size_g": 40.0
+ },
+ "8901499010513_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901499010513",
+  "ingredients_text": "multigrain (66.4%) (wheat (24.6%), corn grits (15.7%) rice (10.1%), rolled barley (8 %), rolled oats (8%)), candied & dry fruits, nut & seed (21%) (candied papaya (6%), candied cranberry (4%), Raisins (4%), almonds (4%), pumpkin Seeds (3%), sugar. Cereal Extract, wheat bran, lodized Salt, vitamins, Flavour (Artificial (Coconut)), Minerals and Antioxidants (INS 320, INS 307b)",
+  "ins": [
+   "307b",
+   "320"
+  ]
+ },
+ "8901063093287_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063093287",
+  "nutrients_per_100g": {
+   "energy": 504.0,
+   "protein": 7.0,
+   "total_sugar": 22.0,
+   "total_fat": 24.0,
+   "saturated_fat": 11.0,
+   "sodium": 0.0
+  }
+ },
+ "8901063093287_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063093287",
+  "ingredients_text": "REFINED WHEAT FLOUR, SUGAR, EDIBLE VEGETABLE OIL (PALM), CASHEW NUTS (4.5%), BUTTER (3%), INVERT SYRUP, MILK SOLIDS, RAISING AGENTS (INS 503, INS 500), EDIBLE COMMON SALT AND EMULSIFIERS (INS 322, INS 471, INS 472e)",
+  "ins": [
+   "322",
+   "471",
+   "472e",
+   "500",
+   "503"
+  ]
+ },
+ "8901030922787_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901030922787",
+  "nutrients_per_100g": {
+   "energy": 285.3,
+   "protein": 0.3,
+   "total_sugar": 68.1,
+   "added_sugar": 64.8,
+   "total_fat": 0.1,
+   "saturated_fat": 0.0,
+   "sodium": 51.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8901030922787_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901030922787",
+  "ingredients_text": "SUGAR, MIXED FRUIT PULP BLEND-60% (PAPAYA PULP, PEAR PULP, APPLE JUICE, BANANA PULP, PINEAPPLE JUICE, ORANGE JUICE, MANGO PULP, GRAPE JUICE), ACIDITY REGULATOR-E330, THICKENER-E440, IODISED SALT, VITAMINS & MINERAL, PRESERVATIVE-E202, NATURAL FLAVOURING SUBSTANCES, FOOD COLOUR-E122.",
+  "ins": [
+   "122",
+   "202",
+   "330",
+   "440"
+  ]
+ },
+ "8909106018327_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8909106018327",
+  "nutrients_per_100g": {
+   "energy": 369.0,
+   "protein": 7.5,
+   "total_sugar": 35.0,
+   "added_sugar": 9.5,
+   "total_fat": 2.5,
+   "saturated_fat": 2.2,
+   "sodium": 450.0
+  },
+  "serving_size_g": 9.0
+ },
+ "8909106018327_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8909106018327",
+  "ingredients_text": "Cereal Extract (50%) (Barley, Wheat Millet), Malted Barley (21%), Sugar, Wheat Flour (Atta), Milk Solids (6%), Minerals, Natural Colour (INS 150c), Wheat Gluten, Acidity Regulators (INS 501(ii), INS 500(ii)], Edible Iodised Salt, Cocoa Powder, Vitamins, Nature Identical Flavouring Substances, Soy Protein Isolate.\r\n\r\nAllergen Information: Contains Wheat, Barley, Milk and Soy.",
+  "ins": [
+   "150c",
+   "500",
+   "500(ii)",
+   "501",
+   "501(ii)"
+  ]
+ },
+ "0846203004878_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "0846203004878",
+  "nutrients_per_100g": {
+   "energy": 544.0,
+   "protein": 9.0,
+   "total_sugar": 9.0,
+   "added_sugar": 9.0,
+   "total_fat": 36.0,
+   "saturated_fat": 8.0,
+   "sodium": 813.0
+  },
+  "serving_size_g": 10.0
+ },
+ "0846203004878_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "0846203004878",
+  "ingredients_text": "Refined Wheat Flour (Maida), Bengal Gram Flour, Refined Groundnut Oil, Sugar Syrup (Refined Sugar, Water), Refined Sugar, Green Chilli, lodised Salt, Coriander Leaves, Grated Desiccated Coconut, Spices (Red Chilli Powder, Cumin Seed Powder, Coriander Seed Powder, Asafoetida), Tamarind Concentrate, Coriander Leaf Extract, Sesame Seeds. A S E",
+  "ins": []
+ },
+ "8901063014411_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063014411",
+  "nutrients_per_100g": {
+   "energy": 449.0,
+   "protein": 7.3,
+   "total_sugar": 25.5,
+   "added_sugar": 23.6,
+   "total_fat": 11.4,
+   "saturated_fat": 5.5,
+   "sodium": 255.0
+  },
+  "serving_size_g": 18.0
+ },
+ "8901063014411_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063014411",
+  "ingredients_text": "refined wheat flour, sugar, edible palm oil, milk solids, invert syrup, leavening agents (E500, E503), salt, emulsifier (E322), dough conditioner (E223), yeast, edible common salt, artificial vanilla flavouring substances",
+  "ins": [
+   "223",
+   "322",
+   "500",
+   "503"
+  ]
+ },
+ "8901491503051_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491503051",
+  "nutrients_per_100g": {
+   "energy": 534.0,
+   "protein": 6.3,
+   "total_sugar": 6.1,
+   "added_sugar": 5.5,
+   "total_fat": 31.9,
+   "saturated_fat": 14.4,
+   "sodium": 664.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8901491503051_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491503051",
+  "ingredients_text": "Potato (80%), Edible Vegetable* Oil, **Seasoning (Sugar, Maltodextrin, lodised Salt, Spices and Condiments, Flavour (Natural and Nature Identical Flavouring Substances), Flavour Enhancers (627, 631), Edible Vegetable Oil (Palm, Sunflower, Peanut), Hydrolysed Vegetable Protein, Cocoa Solids, Lactose). \n\n**As flavouring agent. \n\n*To know the specific type of oil used and its saturated fat value, match the symbol or # with the last character of batch number where ◊ denotes Palmolein and # denotes Rice Bran Oil.",
+  "ins": [
+   "627",
+   "631"
+  ]
+ },
+ "8902579001360_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8902579001360",
+  "ingredients_text": "Water, Sugar, Mango Pulp, Acidity Regulators (INS 330, INS 331iii), Stabilizer (INS 466), Nature-Identical Flavouring Substances (Mango), Antioxidant (INS 300), Food Colour (INS 110)",
+  "ins": [
+   "110",
+   "300",
+   "330",
+   "331",
+   "331(iii)",
+   "466"
+  ]
+ },
+ "8901058000306_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901058000306",
+  "nutrients_per_100g": {
+   "energy": 442.857,
+   "protein": 8.571,
+   "total_sugar": 1.429,
+   "added_sugar": 1.429,
+   "total_fat": 18.571,
+   "saturated_fat": 10.0,
+   "sodium": 1028.57
+  },
+  "serving_size_g": 70.0
+ },
+ "8902579002039_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8902579002039",
+  "nutrients_per_100g": {
+   "energy": 51.8,
+   "protein": 0.0,
+   "total_sugar": 12.9,
+   "added_sugar": 12.9,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 21.2
+  },
+  "serving_size_g": 125.0
+ },
+ "8902579002039_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8902579002039",
+  "ingredients_text": "Water, sugar, carbonating agent (INS 290), acidity regulators (INS 296, INS 331(iii), INS 330), stabilizer (INS 440), natural colour (INS 150d), preservative (INS 211), antioxidant (INS 300), nature-identical flavouring substance (apple).",
+  "ins": [
+   "150d",
+   "211",
+   "290",
+   "296",
+   "300",
+   "330",
+   "331",
+   "331(iii)",
+   "440"
+  ]
+ },
+ "8903754000062_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8903754000062",
+  "ingredients_text": "Drinking Water, Copper Sulphate (0.00041%), iodized Salt",
+  "ins": []
+ },
+ "8902080504060_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8902080504060",
+  "nutrients_per_100g": {
+   "energy": 0.0,
+   "protein": 0.0,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 1.0
+  },
+  "serving_size_g": 250.0
+ },
+ "8902080504060_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8902080504060",
+  "ingredients_text": "TREATED WATER, MINERALS (SALTS OF MAGNESIUM AND CALCIUM)",
+  "ins": []
+ },
+ "89002940_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "89002940",
+  "ingredients_text": "Coconut Oil",
+  "ins": []
+ },
+ "8901725015275_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901725015275",
+  "nutrients_per_100g": {
+   "energy": 507.0,
+   "protein": 7.3,
+   "total_sugar": 35.7,
+   "added_sugar": 33.9,
+   "total_fat": 27.3,
+   "saturated_fat": 12.7,
+   "sodium": 181.5
+  },
+  "serving_size_g": 11.5
+ },
+ "8901725015275_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901725015275",
+  "ingredients_text": "CHOCO CRÈME (38.0%) (SUGAR, REFINED PALMOLEIN, REFINED PALM OIL, COCOA SOLIDS, EMULSIFIER [LECITHIN (FROM SOYABEAN)], NATURE IDENTICAL FLAVOURING SUBSTANCES (CHOCOLATE), ARTIFICIAL FLAVOURING SUBSTANCES (VANILLA)), MAIDA (REFINED WHEAT FLOUR), HYDROGENATED VEGETABLE OIL, SUGAR, INVERT SYRUP, LIQUID GLUCOSE, RAISING AGENTS [INS 503(ii), INS 500(ii), INS 450(i)], COCOA SOLIDS (0.7%), BUTTER, MILK SOLIDS, IODIZED SALT, NATURE IDENTICAL FLAVOURING SUBSTANCES (MILK CHOCOLATE), COLOURS (INS 150c, INS 150d), EMULSIFIERS [LECITHIN (FROM SOYABEAN), MONO AND DIGLYCERIDES OF FATTY ACIDS (FROM PALM OIL)], ARTIFICIAL FLAVOURING SUBSTANCES (MILK, VANILLA). CONTAINS WHEAT, MILK, SOY. MAY CONTAIN NUT, SULPHITE.",
+  "ins": [
+   "150c",
+   "150d",
+   "322",
+   "322(i)",
+   "450",
+   "450(i)",
+   "471",
+   "500",
+   "500(ii)",
+   "503",
+   "503(ii)"
+  ]
+ },
+ "8904004402612_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004402612",
+  "nutrients_per_100g": {
+   "energy": 556.0,
+   "protein": 7.4,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 34.17,
+   "saturated_fat": 15.15,
+   "sodium": 520.0
+  },
+  "serving_size_g": 15.0
+ },
+ "8904004402612_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004402612",
+  "ingredients_text": "Potato (91%), edible vegetable oil (palmolein, cotton seed, corn, sunflower, rice bran), iodised salt (1.3%), black salt & acidity regulator (INS 330).",
+  "ins": [
+   "330"
+  ]
+ },
+ "8901764012914_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764012914",
+  "ingredients_text": "CARBONATED WATER, SUGAR, ACIDITY REGULATOR (338), CAFFEINE (8.7 mg/100 g), COLOUR (150d), FLAVOURS (NATURAL FLAVORING SUBSTANCES).",
+  "ins": [
+   "100",
+   "150d",
+   "338"
+  ]
+ },
+ "90162602_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "90162602",
+  "nutrients_per_100g": {
+   "energy": 463.0,
+   "protein": 0.0,
+   "total_sugar": 11.0,
+   "added_sugar": 11.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 40.0
+  },
+  "serving_size_g": 250.0
+ },
+ "90162602_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "90162602",
+  "ingredients_text": "Water, Sucrose, Glucose, Acidifier (Citric Acid), Carbon Dioxide, Taurine (0.4%), Acidity Regulators (Sodium Bicarbonate, Magnesium Carbonate), Flavourings, Colours (Caramel, Riboflavin), Caffeine (0.03%), Vitamins (Niacin, Pantothenic Acid, B6, B12).",
+  "ins": [
+   "101",
+   "101(i)",
+   "150",
+   "290",
+   "330",
+   "500",
+   "500(ii)",
+   "504",
+   "504(i)"
+  ]
+ },
+ "8901207025365_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901207025365",
+  "nutrients_per_100g": {
+   "energy": 320.0,
+   "protein": 0.0,
+   "total_sugar": 80.0,
+   "added_sugar": 100.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 17.0
+  },
+  "serving_size_g": 21.0
+ },
+ "8901207025365_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901207025365",
+  "ingredients_text": "Honey (100%)",
+  "ins": []
+ },
+ "8902579203016_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8902579203016",
+  "ingredients_text": "TREATED WATER AND MINERALS (0.025%) (MAGNESIUM CHLORIDE, CALCIUM CHLORIDE AND SODIUM HYDROGEN CARBONATE).",
+  "ins": [
+   "500",
+   "500(ii)"
+  ]
+ },
+ "8906010500870_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500870",
+  "nutrients_per_100g": {
+   "energy": 553.0,
+   "protein": 7.6,
+   "total_sugar": 4.6,
+   "added_sugar": 0.0,
+   "total_fat": 32.8,
+   "saturated_fat": 15.6,
+   "sodium": 524.0
+  },
+  "serving_size_g": 30.0
+ },
+ "8906010500870_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500870",
+  "ingredients_text": "Potato",
+  "ins": []
+ },
+ "8901725118921_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901725118921",
+  "nutrients_per_100g": {
+   "energy": 541.0,
+   "protein": 6.9,
+   "total_sugar": 1.8,
+   "added_sugar": 0.15,
+   "total_fat": 32.8,
+   "saturated_fat": 14.8,
+   "sodium": 0.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8901725118921_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901725118921",
+  "ingredients_text": "CEREALS AND PULSES MIX {RICE GRITS, DEGERMED CORN GRITS, BENGAL GRAM GRITS, PEA GRITS), *EDIBLE VEGETABLE OIL AND SEASONING {ONION POWDER, SPICES AND CONDIMENTS, IODIZED SALT, MALTODEXTRIN, BLACK SALT FLAVOUR ENHANCERS (508, 635), ACIDITY REGULATORS (MALIC ACID, CITRIC ACID, TARTARIC ACID), TOMATO POWDER, SUGAR, HYDROLYZED VEGETABLE PROTEIN, GARLIC POWDER, NATURE IDENTICAL FLAVOURING SUBSTANCES AND NATURAL FLAVOURS AND NATURAL FLAVOURING SUBSTANCES}. *TO KNOW THE SPECIFIC TYPE OF OIL USED, MATCH THE SYMBOL (^ OR AA WITH THE LAST CHARACTER OF BATCH NUMBER WHEREIN A DENOTES REFINED PALMOLEIN AND AA DENOTES REFINED RICE BRAN OIL. USED AS FLAVOURING AGENTS. CONTAINS SOY. MAY CONTAIN MILK, WHEAT, BARLEY. es DO NOT BUY THIS PACK IF FOUND TAMPERED WITH.",
+  "ins": [
+   "296",
+   "330",
+   "334",
+   "508",
+   "635"
+  ]
+ },
+ "8901719135088_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719135088",
+  "nutrients_per_100g": {
+   "energy": 492.0,
+   "protein": 7.9,
+   "total_sugar": 8.4,
+   "added_sugar": 7.8,
+   "total_fat": 20.6,
+   "saturated_fat": 9.7,
+   "sodium": 891.0
+  },
+  "serving_size_g": 100.0
+ },
+ "8901058903164_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901058903164",
+  "nutrients_per_100g": {
+   "energy": 436.364,
+   "protein": 6.234,
+   "total_sugar": 35.325,
+   "added_sugar": 29.091,
+   "total_fat": 24.935,
+   "saturated_fat": 24.935,
+   "sodium": 97.662
+  },
+  "serving_size_g": 9.625
+ },
+ "8901058903164_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901058903164",
+  "ingredients_text": "Sugar, Milk solids (16.2%),Fractionated vegetable fat,  Hydrogenated vegetable fats,Refined Wheat flour (Maida), Cocoa solids (4.5%), Emulsifier (Soya lecithin), Yeast,Raising agent (500(ii))Artificial (Vanilla)flavouring substance, lodized salt, Flour treatment agent (516), and Nature-Identical flavouring substances Contains Wheat, Milk, Sesame and Soy. May Contains Nut.",
+  "ins": [
+   "322",
+   "322(i)",
+   "500",
+   "516"
+  ]
+ },
+ "8901123001214_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901123001214",
+  "nutrients_per_100g": {
+   "energy": 433.0,
+   "protein": 4.0,
+   "total_sugar": 37.0,
+   "added_sugar": 37.0,
+   "total_fat": 17.0,
+   "saturated_fat": 13.0,
+   "sodium": 185.0
+  },
+  "serving_size_g": 23.0
+ },
+ "8901123001214_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901123001214",
+  "ingredients_text": "CHOCO COVERING (25%) [SUGAR, HYDROGENATED VEGETABLE FAT (PALM), COCOA SOLIDS, MILK SOLIDS. MULSIFIERS (322,476), ARTIFICIAL IDENTICAL FLAVOURING SUBSTANCE (VANILLA)], REFINED WHEAT FLOUR (MAIDA), SUGAR, LIQUID GLUCOSE, ENTERESTERIFIED & HYDROGENATED VEGETABLE FAT (PALM), HUMECTANTS (420, 422), RAISING AGENTS [500(ii), 503(ii)], MILK SOLIDS, DEXTROSE, PRESERVATIVES (202, 281), EDIBLE COMMON SALT, STABILIZERS (407, 406, 440, 401, 461, 415), ACIDITY REGULATOR [341(i)] AND ARTIFICIAL FLAVOURING SUBSTANCE (MILK).\nAllergen Information: Contains Wheat(Gluten),Milk & Soya. \nPolyols may have laxative effects",
+  "ins": [
+   "202",
+   "281",
+   "341",
+   "401",
+   "406",
+   "407",
+   "415",
+   "420",
+   "422",
+   "440",
+   "461",
+   "500",
+   "503"
+  ]
+ },
+ "8906010500047_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500047",
+  "nutrients_per_100g": {
+   "energy": 539.0,
+   "protein": 7.4,
+   "total_sugar": 5.5,
+   "total_fat": 29.5,
+   "saturated_fat": 14.0,
+   "sodium": 760.0
+  }
+ },
+ "8906010500047_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500047",
+  "ingredients_text": "potato 87%, edible vegetable oil, sugar, spices and condiments, edible common salt, black salt",
+  "ins": []
+ },
+ "8901764012273_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764012273",
+  "nutrients_per_100g": {
+   "energy": 44.0,
+   "protein": 0.0,
+   "total_sugar": 11.0,
+   "added_sugar": 11.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 8.5
+  },
+  "serving_size_g": 750.0
+ },
+ "8901764012273_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764012273",
+  "ingredients_text": "Carbonated water, sugar, acidity regulator (338), caffeine. Contains permitted natural colour (150d) and added flavours (natural flavouring substances).",
+  "ins": [
+   "150d",
+   "338"
+  ]
+ },
+ "8901764175091_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764175091",
+  "ingredients_text": "NGREDIENTS: WATER, MANGO PULP(11.5%), SUGAR, ACIDITY REGULATORS 030 33 STABILIZER (466), ANTIOXIDANT 300 ,SWEETENER (960), COLOUR (110), MANGO FLAVOURS NATURE-DENTICAL & ARTIFICIAL FLAVORING SUBSTANCES",
+  "ins": [
+   "110",
+   "300",
+   "466",
+   "960"
+  ]
+ },
+ "3948764012914_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "3948764012914",
+  "ingredients_text": "Carbonated water, acidity regulators (338, 331(iii)), sweeteners (955, 950), preservative (211), caffeine (9.2 mg/100 g), colour (150d), flavours (natural flavoring substances).",
+  "ins": [
+   "100",
+   "150d",
+   "211",
+   "331",
+   "338",
+   "950",
+   "955"
+  ]
+ },
+ "8906017290033_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906017290033",
+  "nutrients_per_100g": {
+   "energy": 0.0,
+   "protein": 0.0,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 0.0
+  }
+ },
+ "8906017290033_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906017290033",
+  "ingredients_text": "Treated Water, Minerals (Salts of Calcium (1.0*mg), Magnesium (0.5*mg), Pottasium (0.1*mg)\n*Added Quantity Per 100ml",
+  "ins": []
+ },
+ "8901088068734_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901088068734",
+  "nutrients_per_100g": {
+   "energy": 365.789,
+   "protein": 8.684,
+   "total_sugar": 6.053,
+   "added_sugar": 3.2,
+   "total_fat": 7.632,
+   "saturated_fat": 1.842,
+   "sodium": 2088.947
+  },
+  "serving_size_g": 38.0
+ },
+ "8901088068734_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901088068734",
+  "ingredients_text": "Rolled Oats (73.9 %), Maltodectrin, Salt, Spices and Condiments (34%) (Onions, Tumeric, Pepper, Cumin, Garlic, Fenugreek, Clove, Nutmeg, Red Chili), Dried Vegetables (Carrots (1.15%), Onions Flakes (1.15%), Green Peas(0.69%)), Sugar, Starch, Hydrolysed Vegetable Protein, Wheat Powder, Flavour Enhancers NS 627,631), Anlioxidant (320). \r\nCONTAINS ADDED FLAVOUR-NATURAL AND NATURE IDENTICAL FLAVOURING SUBSTANCES.",
+  "ins": []
+ },
+ "8901764042270_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764042270",
+  "ingredients_text": "CARBONATED WATER, SUGAR, ACIDITY REGULATOR (338), CAFFEINE (8.3 mg/100 g), COLOUR (1506) FLAVOURS (NATURAL, NATURE-IDENTICAL & ARTIFICIAL (COLA) FLAVOURING SUBSTANCES). &quot;CONTAINS CAFFEINE&quot;",
+  "ins": [
+   "100",
+   "338"
+  ]
+ },
+ "8901491101813_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491101813",
+  "nutrients_per_100g": {
+   "energy": 537.0,
+   "protein": 6.7,
+   "total_sugar": 3.4,
+   "added_sugar": 2.1,
+   "total_fat": 33.1,
+   "saturated_fat": 12.5,
+   "sodium": 643.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8901491101813_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491101813",
+  "ingredients_text": "Potato (83%). Edible Vegetable Oil&quot;.\n\n*Seasoning (Sugar, lodised Salt, Milk Solids (1.2%), Spices and Condiments, Maltodextrin, Flavour (Natural and Nature Identical Flavouring Substances), Cheese Powder (0.3%), Hydrolysed Vegetable Protein, Flavour Enhancers (627, 631), Edible Vegetable Oil (Palm, Coconut)).\n\nAs flavouring agent.\n\nTo know the specific type of oil used and its saturated fat value, match the symbol or # with the last character of batch number where ◊ denotes Palmolein and # denotes Rice Bran Oil.",
+  "ins": [
+   "627",
+   "631"
+  ]
+ },
+ "8901063139213_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063139213",
+  "nutrients_per_100g": {
+   "energy": 493.5,
+   "protein": 5.0,
+   "total_sugar": 37.0,
+   "added_sugar": 35.1,
+   "total_fat": 20.3,
+   "saturated_fat": 10.1,
+   "sodium": 119.0
+  }
+ },
+ "8901063139213_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063139213",
+  "ingredients_text": "REFINED WHEAT FLOUR (MAIDA) SUGAR (33%) REFINED PALM OIL EDIBLE MAIZE STARCH COLOURS (150a. 150d. 122, 110, 133 & 102) COCOA SOLIDS (2.72) MILK SOLIDS RAISING AGENTS (500m) & 503@] EMULSIFIERS 471 & 322@] MILK CHOCOLATE (0.12) EMULSIFIER (3220))) NATURE IDENTICAL & ARTIFICIAL (VANILLA, CHOCOLATE MILK & MILKY COCOA) FLAVOURING SUBSTANCES IODISED SALT",
+  "ins": [
+   "110",
+   "122",
+   "150a",
+   "150d"
+  ]
+ },
+ "8901063014299_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063014299",
+  "nutrients_per_100g": {
+   "energy": 449.0,
+   "protein": 7.3,
+   "total_sugar": 25.5,
+   "added_sugar": 23.6,
+   "total_fat": 11.4,
+   "saturated_fat": 5.5,
+   "sodium": 255.0
+  }
+ },
+ "8901063014299_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063014299",
+  "ingredients_text": "REFINED WHEAT FLOUR (MAIDA) (66%), SUGAR, REFINED PALM OIL, MILK PRODUCTS [MILK SOLIDS&SWESTENED CONDENSED PARTLY SKIMMED MILK, INVERT SUGAR SYRUP, RAISING AGENTS [503(m) & 500(i)], IODISED SALT, EMULSIFIERS [471 & 322(i)] ARTIFICIAL (MILK, BUTTER&VANILLA) FLAVOURING SUBSTANCES, VITAMINS, DOUGH CONDITIONER (223), MINERALS AND IMPROVER [110101 (Numbers in brackets as per International Numbering System) CONTAINS WHEAT, MILK, SOYA AND SULPHITE.",
+  "ins": [
+   "223",
+   "322",
+   "500",
+   "503"
+  ]
+ },
+ "4897036691427_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "4897036691427",
+  "ingredients_text": "CARBONATED WATER, SUCROSE, GLUCOSE ACIDITY REGULATORS (CITRIC ACID, SODIUM CITRATE), TAURINE (400 mg/100 ml), PRESERVATIVES (SORBIC ACID, BENZOIC ACID CAFFEINE (0.03%), COLOURS [(GRAPESKIN EXTRACT IN RIBOFLAVIN 101(1)), SWEETENER (SUCRALOSE), VITAMINS (83 812), GLUCURONOLACTONE, INOSITOL (2 mg/100 ml)",
+  "ins": [
+   "101",
+   "200",
+   "330",
+   "331",
+   "955"
+  ]
+ },
+ "8906017290064_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906017290064",
+  "ingredients_text": "TREATED WATER, MINERALS (CALCIUM CHLORIDE, MAGNESIUM SULPHATE, POTASSIUM BICARBONATE)",
+  "ins": []
+ },
+ "8901719135255_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719135255",
+  "nutrients_per_100g": {
+   "energy": 489.0,
+   "protein": 6.8,
+   "total_sugar": 19.6,
+   "added_sugar": 19.1,
+   "total_fat": 19.9,
+   "saturated_fat": 9.4,
+   "sodium": 371.0
+  },
+  "serving_size_g": 15.8
+ },
+ "8901719135255_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719135255",
+  "ingredients_text": "Refined wheat flour (maida), refined oils (palmolein and palm), sugar (19.1%), raising agents [503(ii), 500(ii), 341(i)], invert sugar syrup, iodised salt (0.9%), yeast, acidity regulators [270, 296], flour treatment agents [223, 1101(ii), 1100(i)], emulsifier of vegetable origin [472e]. Contains added flavours (artificial flavouring substance - vanilla, butter).",
+  "ins": [
+   "1100",
+   "1101",
+   "223",
+   "270",
+   "296",
+   "341",
+   "472e",
+   "500",
+   "503"
+  ]
+ },
+ "8901491503020_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491503020",
+  "nutrients_per_100g": {
+   "energy": 531.0,
+   "protein": 6.6,
+   "total_sugar": 1.6,
+   "added_sugar": 0.9,
+   "total_fat": 33.0,
+   "saturated_fat": 14.9,
+   "sodium": 677.0
+  },
+  "serving_size_g": 30.5
+ },
+ "8901491503020_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491503020",
+  "ingredients_text": "Potato (83%), Edible Vegetable Oil, *Seasoning (Spices and condiments, Maltodextrin, lodised Salt, Sugar, Flavour (Natural and Nature Identical Flavouring Substances), Edible Vegetable Oil (Sunflower Oil, Palm Oil), Flavour Enhancers (627, 631)).",
+  "ins": [
+   "627",
+   "631"
+  ]
+ },
+ "8901262070546_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901262070546",
+  "nutrients_per_100g": {
+   "energy": 526.0,
+   "protein": 5.3,
+   "total_sugar": 56.6,
+   "added_sugar": 51.0,
+   "total_fat": 29.3,
+   "saturated_fat": 28.3,
+   "sodium": 60.0
+  },
+  "serving_size_g": 10.0
+ },
+ "8901262070546_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901262070546",
+  "ingredients_text": "Sugar, hydrogenated edible vegetable oil (palm kernel oil), milk solids, cocoa solids, emulsifiers (492, 322), artificial flavouring substances (cocoa, vanilla).\nAllergen Information: Contains milk.",
+  "ins": [
+   "322",
+   "492"
+  ]
+ },
+ "8904004403725_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004403725",
+  "nutrients_per_100g": {
+   "energy": 476.0,
+   "protein": 21.31,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 20.93,
+   "saturated_fat": 5.64,
+   "sodium": 160.0
+  },
+  "serving_size_g": 35.0
+ },
+ "8904004403725_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004403725",
+  "ingredients_text": "Split Pulse Moong (Moong Dal) (77%), Refined Cotton Seed Oil & Edible Common Salt.",
+  "ins": []
+ },
+ "89009758_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "89009758",
+  "ingredients_text": "4 www 44334699/L10006171.001/00 89009758 Vevey Dispose Prepaci",
+  "ins": []
+ },
+ "8901058023787_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901058023787",
+  "nutrients_per_100g": {
+   "energy": 384.0,
+   "protein": 8.2,
+   "total_sugar": 1.8,
+   "added_sugar": 1.1,
+   "total_fat": 12.5,
+   "saturated_fat": 8.2,
+   "sodium": 1000.0
+  },
+  "serving_size_g": 70.0
+ },
+ "8901058023787_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901058023787",
+  "ingredients_text": "Noodles: Refined wheat flour (Maida), Palm oil, lodized salt, Iron (mg) 1000.0 700.0 6.90 4.83 Wheat gluten, Thickeners (508 #Guideline Daily Amounts of an average adult (200 &412), Acidity regulators (501 (i) & 500 (i)) and Humectant (451(i)). \r\n\r\nMasala TASTEMAKER®: Mixed Spices (26.2%) (Onion powder Coriander powder, Red chilli powder, Turmeric powder, Garlic powder, Cumin powder, Aniseed powder, Ginger powder, Fenugreek powder, Black pepper powder, Toasted onion powder, Clove powder, Green cardamom powder, Nutmeg powder), Hydrolysed ground protein, Refined wheat flour (Maida), Sugar, Starch, Palm oil, iodized salt, Thickener (508), Acidity regulator (330), Flavour enhancer Colour (150d), Mineral and Wheat gluten.",
+  "ins": [
+   "150d",
+   "330",
+   "412",
+   "451",
+   "500",
+   "501",
+   "508"
+  ]
+ },
+ "8901764032271_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764032271",
+  "nutrients_per_100g": {
+   "energy": 40.0,
+   "protein": 0.0,
+   "total_sugar": 9.8,
+   "added_sugar": 9.8,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 14.0
+  },
+  "serving_size_g": 200.0
+ },
+ "8901764032271_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764032271",
+  "ingredients_text": "CARBONATED WATER, SUGAR, ACIDITY REGULATORS (330, 331(i)), PRESERVATIVE(211), SWEETENER (960), FLAVOURS (NATURAL FLAVORING SUBSTANCES)",
+  "ins": [
+   "211",
+   "330",
+   "331",
+   "960"
+  ]
+ },
+ "8901491101837_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491101837",
+  "nutrients_per_100g": {
+   "energy": 554.0,
+   "protein": 7.0,
+   "total_sugar": 2.6,
+   "added_sugar": 0.51,
+   "total_fat": 35.5,
+   "saturated_fat": 14.0,
+   "sodium": 204.0
+  }
+ },
+ "8901491101837_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491101837",
+  "ingredients_text": "Potato, Edible Vegetable Oil\n\n(Palmolein Oil), &quot;Seasoning (Maltodextrin, lodised Salt, &quot;Spices & Condiments, Sugar, Flavour (Natural and Nature Identical Flavouring Substances), Anticaking Agent (551), Flavour Enhancers (627, 631), Edible Vegetable Oil (Palm)).\n\n&quot;As flavouring agent. &quot;Contains Onion & Garlic",
+  "ins": [
+   "551",
+   "627",
+   "631"
+  ]
+ },
+ "8901491503037_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491503037",
+  "nutrients_per_100g": {
+   "energy": 537.0,
+   "protein": 6.7,
+   "total_sugar": 3.4,
+   "added_sugar": 2.1,
+   "total_fat": 33.1,
+   "saturated_fat": 14.9,
+   "sodium": 643.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8901491503037_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491503037",
+  "ingredients_text": "Potato, Edible Vegetable Oil (Palmolein, Rice Bran Oil), *Seasoning (Sugar, Iodised Sat, _Milk_ Solids, ~Spices & Condiments, Maltodextrin, Flavour (Natural and Nature Identical Flavouring Substances), Cheese Powder, Hydrolysed Vegetable Protein, Flavour Enhancers (627, 631), Edible Vegetable Oil (Palm, Coconut), Anticaking agent (551)).\r\n*As fiavouring agent. ~Contains Onion\r\nALLERGEN ADVICE: Contains _Soy_, _Milk_\r\nMay Contain _Sulphite_",
+  "ins": [
+   "551",
+   "627",
+   "631"
+  ]
+ },
+ "8902579103057_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8902579103057",
+  "ingredients_text": "water, mango pulp (19.5%), sugar, acidity regulators [ins330, ins 331(iii)], preservatives (ins211, insi ins202), antioxidant (ins300), nature-identical flavouring substances (mango) and synthetic food colour (ins110)",
+  "ins": [
+   "110",
+   "202",
+   "211",
+   "300",
+   "330",
+   "331",
+   "331(iii)"
+  ]
+ },
+ "8901063029279_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063029279",
+  "nutrients_per_100g": {
+   "energy": 483.0,
+   "protein": 5.0,
+   "total_sugar": 33.5,
+   "added_sugar": 31.8,
+   "total_fat": 19.0,
+   "saturated_fat": 9.5,
+   "sodium": 214.0
+  },
+  "serving_size_g": 11.5
+ },
+ "8904043551548_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904043551548",
+  "nutrients_per_100g": {
+   "energy": 264.444,
+   "protein": 8.78,
+   "total_sugar": 3.67,
+   "added_sugar": 3.29,
+   "total_fat": 2.73,
+   "saturated_fat": 1.33,
+   "sodium": 389.7
+  },
+  "serving_size_g": 50.0
+ },
+ "8904043551548_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904043551548",
+  "ingredients_text": "Whole Wheat Flour (Atta) (57.3%), Sugar, Gluten, Yeast, Edible Vegetable Oil (Refined Sunflower Oil), lodized Salt, Milk Solids, Oat Flour, Soya Flour, Preservatives (282, 200), Malt Product, Flour Treatment Agents (510, 1100(i)), Acidity Regulators (341(1), 260), Emulsifier (471) and Antioxidant (300).",
+  "ins": [
+   "1100",
+   "200",
+   "260",
+   "282",
+   "300",
+   "341",
+   "471",
+   "510"
+  ]
+ },
+ "8903553601613_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8903553601613",
+  "nutrients_per_100g": {
+   "energy": 200.0,
+   "protein": 3.39,
+   "total_sugar": 3.26,
+   "added_sugar": 0.0,
+   "total_fat": 11.3,
+   "saturated_fat": 3.19,
+   "sodium": 4358.86
+  },
+  "serving_size_g": 100.0
+ },
+ "8903553601613_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8903553601613",
+  "ingredients_text": "Green mangoes, edible common salt, edible rice bran oil, mustard, chilli powder, fenugreek, turmeric powder, acidity regulator, compounded Asafoetida, preservative (INS 211)",
+  "ins": [
+   "211"
+  ]
+ },
+ "8904004402216_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004402216",
+  "nutrients_per_100g": {
+   "energy": 587.0,
+   "protein": 14.12,
+   "total_sugar": 4.23,
+   "added_sugar": 0.0,
+   "total_fat": 42.08,
+   "saturated_fat": 8.61,
+   "sodium": 220.0
+  }
+ },
+ "8904004402216_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004402216",
+  "ingredients_text": "Apple",
+  "ins": []
+ },
+ "8906010504625_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010504625",
+  "nutrients_per_100g": {
+   "energy": 502.0,
+   "protein": 6.9,
+   "total_sugar": 7.9,
+   "added_sugar": 0.8,
+   "total_fat": 24.5,
+   "saturated_fat": 11.4,
+   "sodium": 999.0
+  }
+ },
+ "8906010504625_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010504625",
+  "ingredients_text": "550 BAI ASCHEIN, IL RATED VEG SEASONINE TO COMMON SALT SUGAR ARN MEAL (63 (CONTAINS ONE OR MORE OF THE FOLLOWINGS MALTODI UNORTED VEGETABLE PER UN GARLIC, TOMATO CHILL IDENTICAL FLAVOURING SURED VEGETABLE PROTEIN (SOYA) FLANTICA NATURAL & NATURE EMULSIFIER (INS 471, INS 470), MILK SOLIDS (0.1%), PAPRIKA EXTRACT (INS 1600), FLAVOUR ENHANCER (INS 627, INS 631, (NS 621) ACIDITY REGULATOR (INS 330, INS 296, INS 334|| **AS FLAVOURING & SEASONING AGENT GLUTAMATE THE TORNADO FLAMIN' CHILLI MASALA CONTAINS ADDED MONSUM G NOT RECOMMENDED FOR INFANTS BELOW 12 MONTHS AND PRENOMEN. READY-TO-EAT SAVOURIES | PROPRIETARY FOOD | INDIAN SNACKS & SAVOURES NAMKEEN ALLERGEN ADVICE: CONTAINS SOY & MILK SOLIDS PRODUCT OF INDIA",
+  "ins": [
+   "160c",
+   "296",
+   "330",
+   "334",
+   "470",
+   "471",
+   "627",
+   "631"
+  ]
+ },
+ "8901063016873_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063016873",
+  "nutrients_per_100g": {
+   "energy": 487.0,
+   "protein": 7.0,
+   "total_sugar": 19.4,
+   "added_sugar": 18.5,
+   "total_fat": 19.0,
+   "saturated_fat": 9.0,
+   "sodium": 458.0
+  },
+  "serving_size_g": 13.0
+ },
+ "8901063016873_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063016873",
+  "ingredients_text": "REFINED WHEAT FLOUR MAIDA), REFINED (PALMOLEIN & PALM) OIL, SUGAR (18%), RAISING AGENTS [503(ii), 500(ii) & 341 (i)], IODISED SALT (0.8%), INVERT SUGAR SYRUP, YEAST, ACIDITY REGULATORS (270 & 330), EMULSIFIER (472e), NATURE IDENTICAL AND ARTIFICIAL (VANILLA) FLAVOURING SUBSTANCES AND DOUGH CONDITIONER (223). (Numbers in brackets as per International Numbering System)",
+  "ins": [
+   "223",
+   "330",
+   "341",
+   "472e",
+   "500",
+   "503"
+  ]
+ },
+ "8901719131219_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901719131219",
+  "nutrients_per_100g": {
+   "energy": 454.0,
+   "protein": 6.9,
+   "total_sugar": 25.5,
+   "added_sugar": 25.0,
+   "total_fat": 13.0,
+   "saturated_fat": 6.0,
+   "sodium": 296.0
+  },
+  "serving_size_g": 15.0
+ },
+ "8906001023043_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906001023043",
+  "nutrients_per_100g": {
+   "energy": 900.0,
+   "protein": 0.0,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 100.0,
+   "saturated_fat": 64.0,
+   "sodium": 0.0
+  },
+  "serving_size_g": 5.0
+ },
+ "8906001023043_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906001023043",
+  "ingredients_text": "MILK FAT",
+  "ins": []
+ },
+ "8902080003075_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8902080003075",
+  "nutrients_per_100g": {
+   "energy": 42.0,
+   "protein": 0.0,
+   "total_sugar": 10.6,
+   "added_sugar": 10.5,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 65.0
+  },
+  "serving_size_g": 100.0
+ },
+ "8904004400779_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004400779",
+  "nutrients_per_100g": {
+   "energy": 564.0,
+   "protein": 8.97,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 37.48,
+   "saturated_fat": 16.42,
+   "sodium": 246.0
+  }
+ },
+ "8901725007102_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901725007102",
+  "ingredients_text": "POTATO (60.0%), REFINED PALMOLEIN, SEASONING (IODIZED SALT, RED CHILLI POWDER (1.1%), MALTODEXTRIN, *SPICES AND CONDIMENTS, ONION POWDER, REFINED WHEAT FLOUR (MAIDA), NATURE IDENTICAL FLAVOURING SUBSTANCES, BLACK SALT, MILK SOLIDS, NATURAL FLAVOURS AND NATURAL FLAVOURING SUBSTANCES, SUGAR, TOMATO POWDER, HYDROLYZED VEGETABLE PROTEIN, GARLIC POWDER AND FLAVOUR ENHANCER (INS 508)} AND IODIZED SALT. FUSED AS FLAVOURING AGENTS. CONTAINS SOY, MILK, WHEAT",
+  "ins": [
+   "508"
+  ]
+ },
+ "8901595873258_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901595873258",
+  "nutrients_per_100g": {
+   "energy": 61.0,
+   "protein": 2.0,
+   "total_sugar": 2.6,
+   "added_sugar": 0.0,
+   "total_fat": 0.7,
+   "saturated_fat": 0.4,
+   "sodium": 3686.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8904083303077_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904083303077",
+  "nutrients_per_100g": {
+   "energy": 61.8,
+   "protein": 3.5,
+   "total_sugar": 5.2,
+   "added_sugar": 0.0,
+   "total_fat": 3.0,
+   "saturated_fat": 1.9,
+   "sodium": 45.0
+  },
+  "serving_size_g": 100.0
+ },
+ "8904083303077_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904083303077",
+  "ingredients_text": "Pasteurized Toned Milk & Active Lactic Culture",
+  "ins": []
+ },
+ "8904004401554_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004401554",
+  "nutrients_per_100g": {
+   "energy": 535.0,
+   "protein": 8.4,
+   "total_sugar": 2.51,
+   "added_sugar": 0.0,
+   "total_fat": 30.2,
+   "saturated_fat": 15.6,
+   "sodium": 509.0
+  }
+ },
+ "8901063142664_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063142664",
+  "nutrients_per_100g": {
+   "energy": 483.0,
+   "protein": 9.3,
+   "total_sugar": 12.7,
+   "added_sugar": 12.1,
+   "total_fat": 20.8,
+   "saturated_fat": 10.3,
+   "sodium": 362.0
+  }
+ },
+ "8901063142664_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901063142664",
+  "ingredients_text": "WHEAT FLOUR (ATTA) (65.5%), REFINED PALM OIL, SUGAR, WHEAT BRAN (2.6%), MALTODEXTRIN, MILK PRODUCTS [MILK SOLIDS & WHEY POWDER], INVERT SUGAR SYRUP, RAISING AGENTS [503(ii) & 500(ii)], IODISED SALT, EMULSIFIERS [322(i) & 471], MALT EXTRACT, NATURE IDENTICAL & ARTIFICIAL (VANILLA) FLAVOURING SUBSTANCES AND DOUGH CONDITIONER [223].",
+  "ins": [
+   "223",
+   "322",
+   "471",
+   "500",
+   "503"
+  ]
+ },
+ "8902346034867_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8902346034867",
+  "nutrients_per_100g": {
+   "energy": 33.0,
+   "protein": 0.0,
+   "total_sugar": 8.27,
+   "added_sugar": 7.27,
+   "total_fat": 0.0,
+   "sodium": 71.0
+  },
+  "serving_size_g": 400.0
+ },
+ "8902346034867_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8902346034867",
+  "ingredients_text": "Water, sucrose (5.63%), reconstituted to (10.5%) orange juice from orange juice concentrate, glucose (1.64%), acidity regulators [INS 330, INS 331(i), INS 339(i)], nature identical flavouring substance (orange) and natural flavour, sodium chloride, potassium chloride, magnesium sulphate, calcium lactate, permitted class II preservatives (INS 202, INS 211) & colour (INS 110).",
+  "ins": [
+   "110",
+   "202",
+   "211",
+   "330",
+   "331",
+   "331(i)",
+   "339",
+   "339(i)"
+  ]
+ },
+ "8904004400694_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004400694",
+  "nutrients_per_100g": {
+   "energy": 562.0,
+   "protein": 8.68,
+   "total_sugar": 0.25,
+   "added_sugar": 0.0,
+   "total_fat": 38.12,
+   "saturated_fat": 13.64,
+   "sodium": 624.84
+  }
+ },
+ "8904004400694_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904004400694",
+  "ingredients_text": "Potato, Refined Palmolein Oil, Bengal Gram Flour (Besan), Potato Flakes, Potato Starch, Tapioca Starch, Tepary Beans (Moth Dal) Flour, lodised Salt, Red Chilli Powder, Black Salt, Acidity Regulator (INS 330), Black Pepper, Clove, Cardamom, Dried Ginger Powder, Dried Garlic Powder, Refined Sugar, Cumin Powder, Bay Leaves, Nutmeg, Cinnamon & Mint Leaves.",
+  "ins": [
+   "330"
+  ]
+ },
+ "8906010500276_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500276",
+  "nutrients_per_100g": {
+   "energy": 640.0,
+   "protein": 20.3,
+   "total_sugar": 2.0,
+   "added_sugar": 0.0,
+   "total_fat": 47.4,
+   "saturated_fat": 12.0,
+   "sodium": 798.0
+  },
+  "serving_size_g": 30.0
+ },
+ "8906010500276_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500276",
+  "ingredients_text": "PEANUT (63%), CHICKPEA FLOUR (13%), EDIBLE VEGETABLE OIL (PALMOLEIN, RICE BRAN), CORN FLOUR, BLACK GRAM FLOUR SPICES & CONDIMENTS 2% (CHILLI, BLACK PEPPER, GINGER, DRY MANGO, CLOVE, CAROM SEEDS, TAMARIND), EDIBLE COMMON SALT, ACIDITY REGULATOR (INS 330).",
+  "ins": [
+   "330"
+  ]
+ },
+ "8904071704527_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8904071704527",
+  "ingredients_text": "Plantain Banana (64%), Edible Vegetable Oil (Palmolein), Rock Salt. INGREDIENTS: Banane plantain (64%), huile végétale comestible (palmoléine), sel gemme. المكونات : موز الموز (٦٤) ، زت نا صالح للأل (النخل) ، ملح صخري ergy Advice Product is packed in a factory that handles Peanuts, Tree Nuts, Milk, Wheat, Sesame, Mustard and Soya. produit est emballé dans une usine qui traite des arachides, es noix, du lait, du blé, du sésame, de la moutarde et du soja. يتم تعبئة هذا المنتج في مصنع يتعامل مع الفول السوداني والمكسرات والحليب والقمح والسمسم والخردل وفول الصويا.",
+  "ins": []
+ },
+ "8906010502041_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010502041",
+  "nutrients_per_100g": {
+   "energy": 538.0,
+   "protein": 9.5,
+   "total_sugar": 4.4,
+   "added_sugar": 4.1,
+   "total_fat": 27.5,
+   "saturated_fat": 12.8,
+   "sodium": 773.0
+  },
+  "serving_size_g": 30.0
+ },
+ "8906010502041_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010502041",
+  "ingredients_text": "EDIBLE VEGETABLE OIL (PALMOLEIN, RICE BRAN, CORN), CHICKPEA FLOUR, PUFFED RICE (27%), SUGAR, SPICES & CONDIMENTS 2% (CHILLI, CUMIN, CLOVE, CINNAMON, CORIANDER DRY MANGO, GINGER, CARDAMOM, BLACK PEPPER, MUSTARD, FENNEL, TURMERIC), EDIBLE COMMON SALT, DEHYDRATED VEGETABLE POWDER (GARLIC, LIME, GREEN CHILLI, ONION, TAMARIND), ACIDITY REGULATOR (INS 330), FLAVOUR ENHANCER (INS 635), ANTICAKING AGENT (INS 551), NATURAL & NATURE IDENTICAL FLAVOURING SUBSTANCES (CHILLI, LIME).\nALLERGEN ADVICE: CONTAINS MUSTARD.",
+  "ins": [
+   "330",
+   "551",
+   "635"
+  ]
+ },
+ "8908000794023_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8908000794023",
+  "ingredients_text": "Milk solids.",
+  "ins": []
+ },
+ "8901262180115_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901262180115",
+  "nutrients_per_100g": {
+   "energy": 312.0,
+   "protein": 20.0,
+   "total_sugar": 4.0,
+   "added_sugar": 0.0,
+   "total_fat": 24.0,
+   "saturated_fat": 14.4,
+   "sodium": 9.6
+  },
+  "serving_size_g": 50.0
+ },
+ "8901262180115_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901262180115",
+  "ingredients_text": "milk solids , citric acid",
+  "ins": [
+   "330"
+  ]
+ },
+ "8902080002283_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8902080002283",
+  "nutrients_per_100g": {
+   "energy": 1.2,
+   "protein": 0.0,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 25.0
+  }
+ },
+ "8902080002283_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8902080002283",
+  "ingredients_text": "CARBONATED WATER, ACIDITY REGULATORS (330, 331, 296), FLAVOUR (NATURAL FLAVOURING SUBSTANCES), SWEETENERS (951, 955,950), PRESERVATIVES (211), STABILIZER (436).",
+  "ins": [
+   "211",
+   "296",
+   "330",
+   "331",
+   "436",
+   "950",
+   "951",
+   "955"
+  ]
+ },
+ "8901764072277_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901764072277",
+  "nutrients_per_100g": {
+   "energy": 0.0,
+   "protein": 0.0,
+   "total_sugar": 0.0,
+   "added_sugar": 0.0,
+   "total_fat": 0.0,
+   "saturated_fat": 0.0,
+   "sodium": 2.2
+  },
+  "serving_size_g": 100.0
+ },
+ "8901058023800_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901058023800",
+  "nutrients_per_100g": {
+   "energy": 310.0,
+   "protein": 6.0,
+   "total_sugar": 4.0,
+   "added_sugar": 0.0,
+   "total_fat": 13.0,
+   "saturated_fat": 7.0,
+   "sodium": 970.0
+  },
+  "serving_size_g": 70.0
+ },
+ "8901058023800_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901058023800",
+  "ingredients_text": "Wheat flour (maida), palm oil, iodized salt, wheat gluten, thickeners (501(ii), 500(ii)), humectant (451(i)), onion powder, coriander powder, red chili powder, garlic powder, aniseed powder, ginger powder, black pepper powder, toasted onion powder, clove powder, green cardamom powder, cumin powder, hydrolysed groundnut protein, refined wheat flour, soy oil, iodized salt, thickener (508), acidity regulator (330), color (150d), mineral, wheat gluten",
+  "ins": [
+   "150d",
+   "330",
+   "451",
+   "500",
+   "501",
+   "508"
+  ]
+ },
+ "8906010500894_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500894",
+  "nutrients_per_100g": {
+   "energy": 546.0,
+   "protein": 6.6,
+   "total_sugar": 3.0,
+   "total_fat": 31.6,
+   "saturated_fat": 15.0,
+   "sodium": 649.0
+  }
+ },
+ "8901491100533_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491100533",
+  "nutrients_per_100g": {
+   "energy": 562.0,
+   "protein": 5.6,
+   "total_sugar": 2.0,
+   "added_sugar": 2.0,
+   "total_fat": 35.1,
+   "saturated_fat": 15.8,
+   "sodium": 723.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8901491100533_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491100533",
+  "ingredients_text": "Rice meal (43.2%), edible vegetable oil (palmolein oil), corn meal (20.0%), gram meal (3.3%), spices and condiments (chilli powder, onion powder, fennel powder, ajwain powder, cumin powder, garlic powder, coriander powder, black pepper powder, spice extract, fenugreek powder), sugar, salt, citric acid (330).",
+  "ins": [
+   "330"
+  ]
+ },
+ "8901595862818_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901595862818",
+  "nutrients_per_100g": {
+   "energy": 64.0,
+   "protein": 6.8,
+   "total_sugar": 8.7,
+   "added_sugar": 5.74,
+   "total_fat": 0.0,
+   "sodium": 3108.0
+  },
+  "serving_size_g": 7.0
+ },
+ "8901595862818_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901595862818",
+  "ingredients_text": "Water, lodised Salt, Soybean (10%), Sugar, Natural Colour (INS 150c), Wheat, Acidity Regulator (INS 260), Preservative (INS 202). \r\nAllergen Advice: Contains Wheat & Soy. May contain Nuts, Sesame seeds, Mustard and Milk. DA",
+  "ins": [
+   "150c",
+   "202",
+   "260"
+  ]
+ },
+ "8906010500368_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500368",
+  "nutrients_per_100g": {
+   "energy": 468.0,
+   "protein": 12.1,
+   "total_sugar": 12.3,
+   "added_sugar": 7.0,
+   "total_fat": 17.7,
+   "saturated_fat": 7.0
+  }
+ },
+ "8906010500368_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500368",
+  "ingredients_text": "Edible Vegetable Oil (Palmolein), Chickpea Flour (18%), Green Peas (12%), Rice Flakes (11%), Roasted Peanut (9%),  Chickpea Splits (7%), Sugar(7%), Corn Flakes (6%), Rice Flour, Spices & Condiments 5% (Chilli Powder. Sesame Seeds, Curry Leaves, Coriander Powder, Turmeric Powder, Fennel Powder, Dry Mango Powder, Black Pepper, Cumin Powder, Carom Seed, Ginger Powder, Clove Powder, Cinnamon, Cardamom, Nutmeg, Mace, Bay Leaves), lodized Salt, Acidity Regulator (INS 330).",
+  "ins": [
+   "330"
+  ]
+ },
+ "8901491103084_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491103084",
+  "nutrients_per_100g": {
+   "energy": 561.0,
+   "protein": 5.9,
+   "total_sugar": 2.1,
+   "added_sugar": 1.8,
+   "total_fat": 34.7,
+   "saturated_fat": 15.6,
+   "sodium": 959.0
+  }
+ },
+ "8901491103084_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901491103084",
+  "ingredients_text": "Cereal Products (57%) (Rice Meal (38%), Corn Meal (19%)), Edible Vegetable Oil (Palmolein), *Seasoning (~Spices & Condiments, lodised Salt, Sugar, Tamarind Powder, Flavour (Natural, Nature Identical and Artificial (Spearmint) Flavouring Substances), Maltodextrin, Acidity Regulator (330), Emulsifier (414), Color (160c), Flavour Enhancers (627, 631)), Gram Meal (6%). *As flavouring agent. ~Contains Onion and Garlic enhances 627,631",
+  "ins": [
+   "160c",
+   "330",
+   "414",
+   "627",
+   "631"
+  ]
+ },
+ "89009949_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "89009949",
+  "ingredients_text": "Coffee beans",
+  "ins": []
+ },
+ "8906010500030_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500030",
+  "nutrients_per_100g": {
+   "energy": 539.0,
+   "protein": 7.4,
+   "total_sugar": 5.2,
+   "added_sugar": 4.7,
+   "total_fat": 29.5,
+   "saturated_fat": 14.0,
+   "sodium": 760.0
+  },
+  "serving_size_g": 30.0
+ },
+ "8906010500030_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8906010500030",
+  "ingredients_text": "POTATO (87%), EDIBLE VEGETABLE OIL (PALMOLEIN), SUGAR, SPICES & CONDIMENTS 1% (CHILLI, DRY MANGO, CORIANDER, CUMIN, BLACK PEPPER, GINGER, CLOVE), EDIBLE COMMON SALT, BLACK SALT",
+  "ins": []
+ },
+ "8901725016296_nutrition.jpg": {
+  "source": "open_food_facts",
+  "code": "8901725016296",
+  "nutrients_per_100g": {
+   "energy": 469.0,
+   "protein": 5.9,
+   "total_sugar": 38.4,
+   "added_sugar": 35.0,
+   "total_fat": 17.9,
+   "saturated_fat": 8.9,
+   "sodium": 55.0
+  },
+  "serving_size_g": 20.0
+ },
+ "8901725016296_ingredients.jpg": {
+  "source": "open_food_facts",
+  "code": "8901725016296",
+  "ingredients_text": "MAIDA (REFINED WHEAT FLOUR), SUGAR (35.0%), REFINED PALM OIL, COLOURS (150a, 150c, 150d, 129), STARCH, COCOA SOLIDS (1.8%), RAISING AGENTS [503(ii), 500(ii), 450(i)], ARTIFICIAL FLAVOURING SUBSTANCES (VANILLA, CHOCOLATE), EMULSIFIERS [MONO AND DIGLYCERIDES OF FATTY ACIDS (FROM PALM OIL), LECITHIN (SOY), POLYSORBATE 60 (FROM PALM)], IODIZED SALT, NATURE IDENTICAL FLAVOURING SUBSTANCES (CHOCOLATE), PLAIN CHOCOLATE (0.01%).",
+  "ins": [
+   "129",
+   "150a",
+   "150c",
+   "150d",
+   "322",
+   "322(i)",
+   "435",
+   "450",
+   "471",
+   "500",
+   "503"
+  ]
+ }
+}

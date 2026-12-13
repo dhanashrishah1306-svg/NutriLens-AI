@@ -1,0 +1,10 @@
+{
+  "include": ["."],
+  "extraPaths": [
+    "nutrilense/backend",
+    "nutrilense/evaluation",
+    "backend",
+    "evaluation"
+  ],
+  "typeCheckingMode": "off"
+}

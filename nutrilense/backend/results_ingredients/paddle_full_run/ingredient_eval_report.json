@@ -1,0 +1,807 @@
+{
+  "total_gt_entries": 148,
+  "evaluated_ingredient_images": 148,
+  "skipped_no_ingredient_gt": 134,
+  "errors_count": 0,
+  "text_extraction": {
+    "cer": 0.8721,
+    "wer": 0.9158
+  },
+  "code_mapping": {
+    "ins_precision": 0.7414,
+    "ins_recall": 0.0853,
+    "ins_f1": 0.153,
+    "ins_tp": 43,
+    "ins_fp": 15,
+    "ins_fn": 461
+  },
+  "allergen_matching": {
+    "tp": 31,
+    "fp": 3,
+    "fn": 128,
+    "tn": 378,
+    "precision": 0.9118,
+    "recall": 0.195,
+    "f1": 0.3212,
+    "exact_match_accuracy": 0.1216,
+    "exact_match_images": 18,
+    "unable_to_determine_images": 0
+  },
+  "timing": {
+    "total_time_s": 232.27,
+    "mean_latency_s": 1.5622,
+    "median_latency_s": 1.2998149499981082
+  },
+  "missed_allergens_count": 128,
+  "missed_allergens": [
+    {
+      "image": "0846203004878_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "0846203004878_ingredients.jpg",
+      "missed_group": "peanut",
+      "gt_terms": "groundnut, groundnut oil",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "0846203004878_ingredients.jpg",
+      "missed_group": "sesame",
+      "gt_terms": "sesame",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "7622202225512_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "7622202225512_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soy",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "7622202225512_ingredients.jpg",
+      "missed_group": "sulphite",
+      "gt_terms": "sulphite, sulphite",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058005233_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058005233_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058005233_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya, soya lecithin",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058023787_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058023800_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058023800_ingredients.jpg",
+      "missed_group": "peanut",
+      "gt_terms": "groundnut",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058023800_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058903164_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058903164_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids, milk",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058903164_ingredients.jpg",
+      "missed_group": "sesame",
+      "gt_terms": "sesame, sesame",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058903164_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soya, soya lecithin, soy",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063014299_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8901063014299_ingredients.jpg",
+      "missed_group": "sulphite",
+      "gt_terms": "sulphite, sulphite",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8901063014411_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063014411_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063016873_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063023901_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids, milk",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8901063023901_ingredients.jpg",
+      "missed_group": "sulphite",
+      "gt_terms": "sulphite, sulphite",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8901063029255_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063029255_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, butter, milk solids, milk",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063029255_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya, soya",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063092853_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063092853_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, butter, milk solids, milk",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063092853_ingredients.jpg",
+      "missed_group": "tree_nut",
+      "gt_terms": "cashew",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063093287_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063093287_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, butter, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063093287_ingredients.jpg",
+      "missed_group": "tree_nut",
+      "gt_terms": "cashew",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063093522_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour, wheat",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063093522_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, butter, milk solids, milk",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063093522_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya, soya",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063093522_ingredients.jpg",
+      "missed_group": "tree_nut",
+      "gt_terms": "cashew",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063139213_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063139213_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063139329_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, refined wheat flour, wheat flour, wheat",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063139329_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids, milk",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063139329_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya, soya",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063162914_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901063162914_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, skimmed milk, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901088068734_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, oats",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901123001214_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8901123001214_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids, milk",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8901123001214_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya, soya",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8901262010016_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "butter",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901262070546_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901262180115_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901262260121_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901491101813_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, cheese, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901491103794_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "barley",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901491361026_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901491361026_ingredients.jpg",
+      "missed_group": "sesame",
+      "gt_terms": "sesame",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901491361026_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soy protein",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901491366052_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, wheat",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8901491366052_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, cheese, milk solids, milk",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8901491366052_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soy",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8901491503037_ingredients.jpg",
+      "missed_group": "sulphite",
+      "gt_terms": "sulphite",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8901499008169_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "cream, milk",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8901595862818_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901595862818_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901595862818_ingredients.jpg",
+      "missed_group": "mustard",
+      "gt_terms": "mustard",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901595862818_ingredients.jpg",
+      "missed_group": "sesame",
+      "gt_terms": "sesame",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901595862818_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soybean, soy",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901595862962_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901595862962_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soybean",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901719105913_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901719105913_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "butter",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901719117183_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour, wheat",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901719117183_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "butter",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901719117183_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soy lecithin, soy",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901719129988_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8901719129988_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soy lecithin",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8901719134845_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901719134845_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901719135217_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8901719135248_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8901719135255_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901719135255_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "butter, butter",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901725007102_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8901725015275_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901725015275_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, butter, milk solids, milk",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901725015275_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soy",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901725015275_ingredients.jpg",
+      "missed_group": "sulphite",
+      "gt_terms": "sulphite",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901725016296_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901725016296_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901725118921_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, barley",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901725118921_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8903553601613_ingredients.jpg",
+      "missed_group": "mustard",
+      "gt_terms": "mustard",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8904004400236_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8904004400236_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, whey, milk",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8904004400731_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8904004400731_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8904043551548_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, atta, malt, wheat flour, whole wheat",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8904043551548_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8904043551548_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8904071704527_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8904071704527_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8904071704527_ingredients.jpg",
+      "missed_group": "mustard",
+      "gt_terms": "mustard",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8904071704527_ingredients.jpg",
+      "missed_group": "sesame",
+      "gt_terms": "sesame",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8904071704527_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8904083303077_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8906001023043_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk fat",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8906010500078_ingredients.jpg",
+      "missed_group": "peanut",
+      "gt_terms": "peanut",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8906010500214_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8906010500245_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya, soya",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8906010500276_ingredients.jpg",
+      "missed_group": "peanut",
+      "gt_terms": "peanut",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8906010500368_ingredients.jpg",
+      "missed_group": "peanut",
+      "gt_terms": "peanut",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8906010500368_ingredients.jpg",
+      "missed_group": "sesame",
+      "gt_terms": "sesame",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8906010500863_ingredients.jpg",
+      "missed_group": "peanut",
+      "gt_terms": "peanut",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8906010500863_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8906010501570_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8906010502119_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8906010502232_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, whey, milk solids",
+      "pred_status": "Uncertain"
+    },
+    {
+      "image": "8906010502232_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya",
+      "pred_status": "Uncertain"
+    },
+    {
+      "image": "8906010502294_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya",
+      "pred_status": "Uncertain"
+    },
+    {
+      "image": "8906010504625_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids, milk, milk solids, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8906010504625_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soya, soya",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8906032018513_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soy",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8906032018513_ingredients.jpg",
+      "missed_group": "sulphite",
+      "gt_terms": "sulphite, sulphite",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8908000794023_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8909106018327_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soy protein, soy",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8996001312506_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, malt, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8996001312506_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, whey, butter, cheese, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8996001312506_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soy lecithin",
+      "pred_status": "Unable to determine"
+    }
+  ],
+  "errors": []
+}

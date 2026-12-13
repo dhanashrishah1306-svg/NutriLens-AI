@@ -1,0 +1,60 @@
+{
+ "snacks": [
+  {
+   "name": "Roasted makhana (fox nuts)",
+   "note": "Lightly roasted; check the pack for added oil and salt."
+  },
+  {
+   "name": "Roasted chana (chickpeas)",
+   "note": "Usually higher in protein and fibre than fried snacks; check sodium."
+  },
+  {
+   "name": "Unsalted roasted nuts or seeds",
+   "note": "Energy-dense, so portion size matters; avoid if allergic."
+  }
+ ],
+ "biscuits": [
+  {
+   "name": "Ragi or oats-based biscuits with no palm oil",
+   "note": "Compare the sugar and fibre lines on the pack."
+  },
+  {
+   "name": "Whole-grain options",
+   "note": "Check that refined wheat flour (maida) is not the first ingredient."
+  }
+ ],
+ "beverages": [
+  {
+   "name": "Plain buttermilk (chaas) or nimbu pani with little sugar",
+   "note": "Check salt and sugar added at home or on the pack."
+  },
+  {
+   "name": "Unsweetened coconut water",
+   "note": "Natural sugars still count; compare per-serve values."
+  }
+ ],
+ "dairy": [
+  {
+   "name": "Plain curd or unsweetened lassi",
+   "note": "Flavoured versions usually add sugar."
+  }
+ ],
+ "noodles": [
+  {
+   "name": "Millet or whole-grain noodles / vermicelli",
+   "note": "Seasoning sachets are the main sodium source; use less of the sachet."
+  }
+ ],
+ "cereals": [
+  {
+   "name": "Plain oats, dalia or muesli with no added sugar",
+   "note": "Check the sugar line; flavoured oats often add sugar."
+  }
+ ],
+ "condiments": [
+  {
+   "name": "Home-made chutney or pickle with less oil and salt",
+   "note": "Pickles and sauces are often high in sodium; use small portions."
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+  "total_gt_entries": 148,
+  "evaluated_ingredient_images": 148,
+  "skipped_no_ingredient_gt": 134,
+  "errors_count": 0,
+  "text_extraction": {
+    "cer": 0.2215,
+    "wer": 0.3494
+  },
+  "code_mapping": {
+    "ins_precision": 0.8094,
+    "ins_recall": 0.7837,
+    "ins_f1": 0.7964,
+    "ins_tp": 395,
+    "ins_fp": 93,
+    "ins_fn": 109
+  },
+  "allergen_matching": {
+    "tp": 148,
+    "fp": 71,
+    "fn": 11,
+    "tn": 1352,
+    "precision": 0.6758,
+    "recall": 0.9308,
+    "f1": 0.7831,
+    "exact_match_accuracy": 0.6419,
+    "exact_match_images": 95,
+    "unable_to_determine_images": 0
+  },
+  "timing": {
+    "total_time_s": 1411.79,
+    "mean_latency_s": 9.4949,
+    "median_latency_s": 7.903649949992541
+  },
+  "missed_allergens_count": 11,
+  "missed_allergens": [
+    {
+      "image": "8901058023800_ingredients.jpg",
+      "missed_group": "gluten",
+      "gt_terms": "wheat, maida, refined wheat flour, wheat flour",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058023800_ingredients.jpg",
+      "missed_group": "peanut",
+      "gt_terms": "groundnut",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901058023800_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901491101813_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, cheese, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901491361026_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901491361026_ingredients.jpg",
+      "missed_group": "sesame",
+      "gt_terms": "sesame",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901491361026_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soy protein",
+      "pred_status": "Unable to determine"
+    },
+    {
+      "image": "8901719105913_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "butter",
+      "pred_status": "Allergen detected"
+    },
+    {
+      "image": "8906010500245_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soya, soya",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8906010504625_ingredients.jpg",
+      "missed_group": "milk",
+      "gt_terms": "milk, milk solids, milk solids, milk, milk solids, milk solids",
+      "pred_status": "Not identified as an allergen"
+    },
+    {
+      "image": "8906010504625_ingredients.jpg",
+      "missed_group": "soy",
+      "gt_terms": "soy, soya, soya",
+      "pred_status": "Not identified as an allergen"
+    }
+  ],
+  "errors": []
+}

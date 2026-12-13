@@ -1,0 +1,48 @@
+{
+ "palm_based": {
+  "label": "Palm-based fat",
+  "level": "watch",
+  "terms": [
+   "palm oil",
+   "palmolein",
+   "palm olein",
+   "refined palm oil",
+   "palm kernel oil",
+   "palm kernel"
+  ]
+ },
+ "hydrogenated": {
+  "label": "Hydrogenated fat (possible trans fat)",
+  "level": "watch",
+  "terms": [
+   "hydrogenated vegetable fat",
+   "hydrogenated vegetable oil",
+   "partially hydrogenated",
+   "hydrogenated fat",
+   "hydrogenated oil",
+   "vanaspati",
+   "margarine",
+   "bakery shortening",
+   "shortening"
+  ]
+ },
+ "interesterified": {
+  "label": "Interesterified fat",
+  "level": "watch",
+  "terms": [
+   "interesterified"
+  ]
+ },
+ "saturated_source": {
+  "label": "High-saturated-fat source",
+  "level": "info",
+  "terms": [
+   "coconut oil",
+   "ghee",
+   "butter",
+   "cocoa butter",
+   "milk fat",
+   "cream"
+  ]
+ }
+}

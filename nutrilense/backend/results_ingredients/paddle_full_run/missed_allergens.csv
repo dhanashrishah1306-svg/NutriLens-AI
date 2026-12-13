@@ -1,0 +1,129 @@
+image,missed_group,gt_terms,pred_status
+0846203004878_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+0846203004878_ingredients.jpg,peanut,"groundnut, groundnut oil",Unable to determine
+0846203004878_ingredients.jpg,sesame,sesame,Unable to determine
+7622202225512_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+7622202225512_ingredients.jpg,soy,"soy, soy",Unable to determine
+7622202225512_ingredients.jpg,sulphite,"sulphite, sulphite",Unable to determine
+8901058005233_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901058005233_ingredients.jpg,milk,"milk, milk solids, milk solids",Unable to determine
+8901058005233_ingredients.jpg,soy,"soya, soya lecithin",Unable to determine
+8901058023787_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901058023800_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901058023800_ingredients.jpg,peanut,groundnut,Unable to determine
+8901058023800_ingredients.jpg,soy,soy,Unable to determine
+8901058903164_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901058903164_ingredients.jpg,milk,"milk, milk solids, milk solids, milk",Unable to determine
+8901058903164_ingredients.jpg,sesame,"sesame, sesame",Unable to determine
+8901058903164_ingredients.jpg,soy,"soy, soya, soya lecithin, soy",Unable to determine
+8901063014299_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Allergen detected
+8901063014299_ingredients.jpg,sulphite,"sulphite, sulphite",Allergen detected
+8901063014411_ingredients.jpg,gluten,"wheat, refined wheat flour, wheat flour",Unable to determine
+8901063014411_ingredients.jpg,milk,"milk, milk solids, milk solids",Unable to determine
+8901063016873_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901063023901_ingredients.jpg,milk,"milk, milk solids, milk solids, milk",Allergen detected
+8901063023901_ingredients.jpg,sulphite,"sulphite, sulphite",Allergen detected
+8901063029255_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901063029255_ingredients.jpg,milk,"milk, milk solids, butter, milk solids, milk",Unable to determine
+8901063029255_ingredients.jpg,soy,"soya, soya",Unable to determine
+8901063092853_ingredients.jpg,gluten,"wheat, refined wheat flour, wheat flour",Unable to determine
+8901063092853_ingredients.jpg,milk,"milk, milk solids, butter, milk solids, milk",Unable to determine
+8901063092853_ingredients.jpg,tree_nut,cashew,Unable to determine
+8901063093287_ingredients.jpg,gluten,"wheat, refined wheat flour, wheat flour",Unable to determine
+8901063093287_ingredients.jpg,milk,"milk, milk solids, butter, milk solids",Unable to determine
+8901063093287_ingredients.jpg,tree_nut,cashew,Unable to determine
+8901063093522_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour, wheat",Unable to determine
+8901063093522_ingredients.jpg,milk,"milk, milk solids, butter, milk solids, milk",Unable to determine
+8901063093522_ingredients.jpg,soy,"soya, soya",Unable to determine
+8901063093522_ingredients.jpg,tree_nut,cashew,Unable to determine
+8901063139213_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901063139213_ingredients.jpg,milk,"milk, milk solids, milk solids",Unable to determine
+8901063139329_ingredients.jpg,gluten,"wheat, refined wheat flour, wheat flour, wheat",Unable to determine
+8901063139329_ingredients.jpg,milk,"milk, milk solids, milk solids, milk",Unable to determine
+8901063139329_ingredients.jpg,soy,"soya, soya",Unable to determine
+8901063162914_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901063162914_ingredients.jpg,milk,"milk, milk solids, skimmed milk, milk solids",Unable to determine
+8901088068734_ingredients.jpg,gluten,"wheat, oats",Unable to determine
+8901123001214_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Not identified as an allergen
+8901123001214_ingredients.jpg,milk,"milk, milk solids, milk solids, milk",Not identified as an allergen
+8901123001214_ingredients.jpg,soy,"soya, soya",Not identified as an allergen
+8901262010016_ingredients.jpg,milk,butter,Unable to determine
+8901262070546_ingredients.jpg,milk,"milk, milk solids, milk solids",Unable to determine
+8901262180115_ingredients.jpg,milk,"milk, milk solids, milk solids",Unable to determine
+8901262260121_ingredients.jpg,milk,milk,Unable to determine
+8901491101813_ingredients.jpg,milk,"milk, milk solids, cheese, milk solids",Unable to determine
+8901491103794_ingredients.jpg,gluten,barley,Unable to determine
+8901491361026_ingredients.jpg,milk,"milk, milk solids, milk solids",Unable to determine
+8901491361026_ingredients.jpg,sesame,sesame,Unable to determine
+8901491361026_ingredients.jpg,soy,"soy, soy protein",Unable to determine
+8901491366052_ingredients.jpg,gluten,"wheat, wheat",Not identified as an allergen
+8901491366052_ingredients.jpg,milk,"milk, milk solids, cheese, milk solids, milk",Not identified as an allergen
+8901491366052_ingredients.jpg,soy,"soy, soy",Not identified as an allergen
+8901491503037_ingredients.jpg,sulphite,sulphite,Allergen detected
+8901499008169_ingredients.jpg,milk,"cream, milk",Allergen detected
+8901595862818_ingredients.jpg,gluten,wheat,Unable to determine
+8901595862818_ingredients.jpg,milk,milk,Unable to determine
+8901595862818_ingredients.jpg,mustard,mustard,Unable to determine
+8901595862818_ingredients.jpg,sesame,sesame,Unable to determine
+8901595862818_ingredients.jpg,soy,"soy, soybean, soy",Unable to determine
+8901595862962_ingredients.jpg,gluten,wheat,Unable to determine
+8901595862962_ingredients.jpg,soy,"soy, soybean",Unable to determine
+8901719105913_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901719105913_ingredients.jpg,milk,butter,Unable to determine
+8901719117183_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour, wheat",Unable to determine
+8901719117183_ingredients.jpg,milk,butter,Unable to determine
+8901719117183_ingredients.jpg,soy,"soy, soy lecithin, soy",Unable to determine
+8901719129988_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Not identified as an allergen
+8901719129988_ingredients.jpg,soy,"soy, soy lecithin",Not identified as an allergen
+8901719134845_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901719134845_ingredients.jpg,milk,"milk, milk solids, milk solids",Unable to determine
+8901719135217_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Allergen detected
+8901719135248_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Not identified as an allergen
+8901719135255_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901719135255_ingredients.jpg,milk,"butter, butter",Unable to determine
+8901725007102_ingredients.jpg,soy,soy,Allergen detected
+8901725015275_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901725015275_ingredients.jpg,milk,"milk, milk solids, butter, milk solids, milk",Unable to determine
+8901725015275_ingredients.jpg,soy,"soy, soy",Unable to determine
+8901725015275_ingredients.jpg,sulphite,sulphite,Unable to determine
+8901725016296_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901725016296_ingredients.jpg,soy,soy,Unable to determine
+8901725118921_ingredients.jpg,gluten,"wheat, barley",Unable to determine
+8901725118921_ingredients.jpg,soy,soy,Unable to determine
+8903553601613_ingredients.jpg,mustard,mustard,Unable to determine
+8904004400236_ingredients.jpg,gluten,wheat,Allergen detected
+8904004400236_ingredients.jpg,milk,"milk, whey, milk",Allergen detected
+8904004400731_ingredients.jpg,milk,milk,Unable to determine
+8904004400731_ingredients.jpg,soy,soy,Unable to determine
+8904043551548_ingredients.jpg,gluten,"wheat, atta, malt, wheat flour, whole wheat",Unable to determine
+8904043551548_ingredients.jpg,milk,"milk, milk solids, milk solids",Unable to determine
+8904043551548_ingredients.jpg,soy,soya,Unable to determine
+8904071704527_ingredients.jpg,gluten,wheat,Unable to determine
+8904071704527_ingredients.jpg,milk,milk,Unable to determine
+8904071704527_ingredients.jpg,mustard,mustard,Unable to determine
+8904071704527_ingredients.jpg,sesame,sesame,Unable to determine
+8904071704527_ingredients.jpg,soy,soya,Unable to determine
+8904083303077_ingredients.jpg,milk,milk,Unable to determine
+8906001023043_ingredients.jpg,milk,"milk, milk fat",Unable to determine
+8906010500078_ingredients.jpg,peanut,peanut,Unable to determine
+8906010500214_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8906010500245_ingredients.jpg,soy,"soya, soya",Unable to determine
+8906010500276_ingredients.jpg,peanut,peanut,Unable to determine
+8906010500368_ingredients.jpg,peanut,peanut,Unable to determine
+8906010500368_ingredients.jpg,sesame,sesame,Unable to determine
+8906010500863_ingredients.jpg,peanut,peanut,Not identified as an allergen
+8906010500863_ingredients.jpg,soy,soya,Not identified as an allergen
+8906010501570_ingredients.jpg,soy,soya,Allergen detected
+8906010502119_ingredients.jpg,soy,soya,Unable to determine
+8906010502232_ingredients.jpg,milk,"milk, milk solids, whey, milk solids",Uncertain
+8906010502232_ingredients.jpg,soy,soya,Uncertain
+8906010502294_ingredients.jpg,soy,soya,Uncertain
+8906010504625_ingredients.jpg,milk,"milk, milk solids, milk solids, milk, milk solids, milk solids",Unable to determine
+8906010504625_ingredients.jpg,soy,"soy, soya, soya",Unable to determine
+8906032018513_ingredients.jpg,soy,"soy, soy",Allergen detected
+8906032018513_ingredients.jpg,sulphite,"sulphite, sulphite",Allergen detected
+8908000794023_ingredients.jpg,milk,"milk, milk solids, milk solids",Unable to determine
+8909106018327_ingredients.jpg,soy,"soy, soy protein, soy",Allergen detected
+8996001312506_ingredients.jpg,gluten,"wheat, malt, refined wheat flour, wheat flour",Unable to determine
+8996001312506_ingredients.jpg,milk,"milk, milk solids, whey, butter, cheese, milk solids",Unable to determine
+8996001312506_ingredients.jpg,soy,"soy, soy lecithin",Unable to determine

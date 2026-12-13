@@ -1,0 +1,12 @@
+image,missed_group,gt_terms,pred_status
+8901058023800_ingredients.jpg,gluten,"wheat, maida, refined wheat flour, wheat flour",Unable to determine
+8901058023800_ingredients.jpg,peanut,groundnut,Unable to determine
+8901058023800_ingredients.jpg,soy,soy,Unable to determine
+8901491101813_ingredients.jpg,milk,"milk, milk solids, cheese, milk solids",Unable to determine
+8901491361026_ingredients.jpg,milk,"milk, milk solids, milk solids",Unable to determine
+8901491361026_ingredients.jpg,sesame,sesame,Unable to determine
+8901491361026_ingredients.jpg,soy,"soy, soy protein",Unable to determine
+8901719105913_ingredients.jpg,milk,butter,Allergen detected
+8906010500245_ingredients.jpg,soy,"soya, soya",Not identified as an allergen
+8906010504625_ingredients.jpg,milk,"milk, milk solids, milk solids, milk, milk solids, milk solids",Not identified as an allergen
+8906010504625_ingredients.jpg,soy,"soy, soya, soya",Not identified as an allergen

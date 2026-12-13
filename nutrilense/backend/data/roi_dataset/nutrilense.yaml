@@ -1,0 +1,8 @@
+path: C:\Users\dhana\Downloads\NutriLense (1)\nutrilense\backend\data\roi_dataset
+train: train/images
+val: valid/images
+names:
+  0: ROI_NIP
+  1: ROI_ING
+  2: ROI_LOGO
+  3: ROI_CODE

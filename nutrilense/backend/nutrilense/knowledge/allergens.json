@@ -1,0 +1,114 @@
+{
+ "gluten": [
+  "wheat",
+  "maida",
+  "atta",
+  "semolina",
+  "suji",
+  "sooji",
+  "rava",
+  "barley",
+  "rye",
+  "malt",
+  "spelt",
+  "durum",
+  "refined wheat flour",
+  "refined flour",
+  "triticale",
+  "couscous",
+  "oats",
+  "wheat flour",
+  "whole wheat",
+  "wholegrain",
+  "whole grain"
+ ],
+ "milk": [
+  "milk",
+  "milk solids",
+  "whey",
+  "lactose",
+  "skimmed milk",
+  "skim milk",
+  "milk powder",
+  "butter",
+  "ghee",
+  "cream",
+  "curd",
+  "paneer",
+  "casein",
+  "caseinate",
+  "cheese",
+  "buttermilk",
+  "khoa",
+  "milk fat",
+  "yoghurt",
+  "yogurt",
+  "milk protein",
+  "whey protein",
+  "milk solids"
+ ],
+ "egg": [
+  "egg",
+  "egg white",
+  "egg yolk",
+  "albumin",
+  "lysozyme",
+  "mayonnaise"
+ ],
+ "peanut": [
+  "peanut",
+  "groundnut",
+  "peanut oil",
+  "groundnut oil"
+ ],
+ "tree_nut": [
+  "almond",
+  "cashew",
+  "walnut",
+  "pistachio",
+  "hazelnut",
+  "pecan",
+  "macadamia",
+  "brazil nut"
+ ],
+ "soy": [
+  "soy",
+  "soya",
+  "soybean",
+  "soy lecithin",
+  "soya lecithin",
+  "tofu",
+  "soy protein",
+  "soya protein",
+  "textured soy",
+  "textured soya"
+ ],
+ "fish": [
+  "fish",
+  "anchovy",
+  "fish oil",
+  "fish sauce",
+  "surimi"
+ ],
+ "crustacean": [
+  "prawn",
+  "shrimp",
+  "crab",
+  "lobster",
+  "crustacean"
+ ],
+ "sesame": [
+  "sesame",
+  "tahini",
+  "gingelly"
+ ],
+ "sulphite": [
+  "sulphite",
+  "sulfite",
+  "sulphur dioxide",
+  "metabisulphite"
+ ],
+ "mustard": [
+  "mustard"
+ ]
+}
