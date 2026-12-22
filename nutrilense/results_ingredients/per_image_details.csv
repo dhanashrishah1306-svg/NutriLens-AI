@@ -1,6 +1,0 @@
-image,status,gt_allergens,pred_allergens,gt_ins,pred_ins,ins_tp,ins_fp,ins_fn,allergen_tp,allergen_fp,allergen_fn,allergen_tn,exact_match,n_items,cer,wer,latency_s,error
-0846203004878_ingredients.jpg,Allergen detected,"gluten, peanut, sesame","gluten, peanut, sesame",none,none,0,0,0,3,0,0,8,True,9,0.0848,0.383,1.77,
-3948764012914_ingredients.jpg,Uncertain,none_in_gt,none_detected,"100, 150d, 211, 331, 338, 950, 955",none,0,0,7,0,0,0,11,True,1,0.2429,0.8571,6.272,
-3948764032301_ingredients.jpg,Not identified as an allergen,none_in_gt,none_detected,"211, 330, 331",none,0,0,3,0,0,0,11,True,1,0.8033,1.0,2.421,
-3948764032707_ingredients.jpg,Not identified as an allergen,none_in_gt,none_detected,"330, 331, 960",960,1,0,2,0,0,0,11,True,1,0.748,1.0,5.947,
-3948764032912_ingredients.jpg,Not identified as an allergen,none_in_gt,none_detected,none,none,0,0,0,0,0,0,11,True,1,0.5,1.0,1.314,
